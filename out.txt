@@ -1,0 +1,2337 @@
+Ahmet Kayra Sener
+Independent research
+aksener@aol.com
+
+
+
+November 2026
+
+
+2027 Global
+Macroeconomic &
+Fixed Income Outlook
+Income while the shock unwinds
+2027 Global Outlook                                                                                                     Ahmet Kayra Sener
+
+
+2027 GLOBAL OUTLOOK
+
+
+Income while the shock unwinds
+The central investment question for 2027 is not                         Intermediate US sovereign exposure is favoured over
+whether inflation eventually moderates, but whether                     indiscriminate long-end duration. Credit requires a
+the price of financing falls far enough to reward taking                separate test: an attractive all-in yield is not evidence
+additional risk. A decline in headline inflation can                    of adequate spread compensation. The hurdle model is
+coexist with sticky services prices, substantial                        conditional; current market spreads must be verified.
+government borrowing and higher real term premia. In                    Sterling policy divergence merits attention, while
+that environment, buying duration indiscriminately is a                 emerging-market income must survive currency
+weaker proposition than choosing the maturity at                        translation and funding friction.
+which carry, prospective repricing and adverse-state
+losses are most balanced.
+Türkiye sharpens that argument. An improving inflation                  These conclusions are conditional, not a claim of
+trend and relatively low public debt are not sufficient to              certainty. The nine-country growth model,
+make lira bonds attractive when expectations remain                     fourteen-year US duration reconstruction and
+dispersed, reserves have fallen and funding costs are                   matched-tenor global valuation screen challenge rather
+high. A hard-currency security removes direct lira                      than merely restate the central narrative. The four
+translation for a USD investor, but not the risk that                   shared scenarios make the opportunity cost of a wrong
+currency weakness undermines sovereign                                  forecast explicit. Where the market evidence is
+creditworthiness. The following research distinguishes                  incomplete, the appropriate judgement is to withhold a
+a macroeconomic opportunity from an investable one.                     directional position rather than invent pricing. The aim
+                                                                        is a consistent framework for deciding what risk is
+                                                                        worth paying for.
+
+
+Contents
+01 Global macroeconomic outlook                                                                                                       3
+02 Global rates & sovereign bonds                                                                                                     9
+03 The Policy Gap                                                                                                                     18
+04 Global credit markets                                                                                                              23
+05 Emerging markets debt & currencies                                                                                                 27
+06 Fixed income investment playbook                                                                                                   32
+07 Methodology, sources and risk considerations                                                                                       34
+
+
+Research cutoff: 29 November 2026. All forecasts are conditional research estimates. Important information and sources appear in the back
+matter.
+
+
+
+
+How to read the investment conclusions
+The outlook separates economic forecasts, conditional return models and investable prices. The first two establish a
+research view; the third requires comparable, dated market quotations. In particular, the two Treasury
+specifications test the sensitivity of the duration preference, while credit and currency models establish
+underwriting thresholds rather than executable trades.
+
+
+
+
+Independent research | 29 November 2026                                                                                                     2
+2027 Global Outlook                                                                                                  Ahmet Kayra Sener
+
+
+01 / Global macroeconomic outlook
+
+
+The cost of capital can stay high after inflation
+peaks
+The central forecast is a gradual unwind of energy                      The base case is not the expected value. A 50% central
+inflation without a return to the low-rate regime. The                  probability and meaningful inflation and recession tails
+US has stronger recent activity than Europe, but its                    imply that a single-point forecast is an insufficient guide
+long-end pricing is also exposed to sustained public                    to asset allocation. In particular, the inflation tail can
+borrowing. The principal disagreement with a                            simultaneously damage government duration and
+conventional duration rally is that lower policy rates do               credit; a low-quality credit sleeve is not a reliable
+not automatically compress term premia. A portfolio                     diversifier of sovereign supply risk.
+should distinguish recession insurance from capital
+preservation.
+
+
+The 2027 forecast dashboard
+ Metric                                     Latest / dated                                       2027 central view
+
+ Global real GDP                            IMF 2026 forecast 3.1%                               3.2% annual
+
+ Global inflation                           See regional CPI exhibit                             4.1% annual
+
+ US GDP                                     4.3% Q3 annualised q/q                               2.0% annual
+
+ US 10Y yield                               4.94% 27 Nov                                         4.85% year-end
+
+ UK Bank Rate                               4.00% observed                                       3.75% year-end
+
+ CBRT repo rate                             36% 22 Oct                                           29% year-end
+
+ USD/TRY                                    50.7871 27 Nov ECB cross                             62.0 end horizon
+
+Forecast dashboard. Independent estimates; source and horizon conventions detailed in the relevant sections.
+
+
+The 2027 investment case
+A gradual retreat in energy inflation can support                       Preferred risk
+nominal bonds while governments still pay more to                       In the USD sovereign model, five-year par exposure
+borrow at long maturities.                                              earns 5.72% probability-weighted against 4.61% for the
+                                                                        one-year proxy. Five-year return falls to 1.18% in the
+Principal conclusion
+                                                                        inflation and fiscal state. The same state costs the
+The independent base case is 3.2% global real growth                    ten-year 2.46% and the thirty-year 10.87%. Use shorter
+on a PPP basis and 4.1% global annual inflation. US                     maturities when protecting a spending date matters
+growth slows to 2.0%, against 2.3% in the Philadelphia                  more than recession protection.
+Fed economist survey. UK growth is 0.8%, against 1.2%
+from the IMF and 1.0% from the OBR. The UK energy                       Where pricing differs
+shock can hurt real incomes well before it eases                        The large measured gap is sterling policy. The
+headline inflation.                                                     independent 3.75% end-2027 Bank Rate compares
+                                                                        with the Bank of England’s approximately 4.90%
+                                                                        October-average OIS endpoint and a 4.00% survey
+                                                                        median. Refresh the forward curve before underwriting
+                                                                        risk. The US 10-year target of 4.85% sits near surveyed
+                                                                        levels.
+
+What changes the view
+Persistent energy disruption, UK wage pass-through or renewed US services inflation would make the base case
+less persuasive. If hiring and consumption weaken together, nominal duration becomes more valuable. A
+term-premium shock can still offset an easing cycle at the long end.
+
+
+
+Independent research | 29 November 2026                                                                                             3
+2027 Global Outlook                                                                                                   Ahmet Kayra Sener
+
+
+Exhibit 1 / Four ways the shock can unwind
+ Scenario                              Weight             World GDP             World CPI              US GDP               US CPI
+
+ Base                                  50%                3.2                   4.1                    2.0                  3.0
+
+ Disinflationary expansion             20%                3.6                   3.3                    2.5                  2.3
+
+ Inflation and fiscal shock            20%                2.4                   5.6                    1.3                  4.6
+
+ Recession and stress                  10%                2.0                   2.8                    -0.3                 1.9
+
+GDP and CPI are 2027 annual changes, %. Weights are subjective and returns are conditional. Source Independent estimates.
+
+
+The starting point
+US activity entered the fourth quarter with momentum.                    The European contrast
+The UK and euro area are more directly exposed to                        UK Q3 GDP rose 0.7% quarter on quarter in the first
+energy import costs.                                                     estimate. October CPI rose to 3.6%, with services at
+                                                                         3.7%. Euro area headline inflation was 4.0% in October,
+The evidence
+                                                                         alongside 0.4% third-quarter growth. These measures
+US real output rose 4.3% annualised in Q3, up from                       suggest a policy response to the inflation shock remains
+2.2% in Q2, while October core PCE inflation was 3.3%                    plausible even as forward private demand comes under
+year on year. A high quarterly print raises near-term                    pressure.
+demand risk and can coexist with slower
+annual-average growth next year. The 2024 US growth                      Why labour and prices matter
+reference is the February 2025 BEA estimate, and                         An energy shock initially lowers real wages. A lasting
+historical measures may be revised.                                      inflation problem requires transmission into
+                                                                         settlements, margins or expectations. The October UK
+                                                                         split between core and services CPI is a useful test of
+                                                                         that transmission. Hiring, hours and private regular pay
+                                                                         should be assessed together before inferring slack.
+
+Exhibit 2 / The observed starting point
+ Economy                         Measure                        Period                Level              Units
+
+ United States                   Real GDP                       2026-Q3               4.3                % q/q annualised
+
+ United States                   Real GDP                       2026-Q2               2.2                % q/q annualised
+
+ United States                   Core PCE                       2026-10               3.3                % y/y
+
+ United Kingdom                  Headline CPI                   2026-10               3.6                % y/y
+
+ United Kingdom                  Core CPI                       2026-10               2.8                % y/y
+
+ United Kingdom                  Services CPI                   2026-10               3.7                % y/y
+
+ Euro area                       Real GDP                       2026-Q3               0.4                % q/q
+
+ Euro area                       Headline HICP                  2026-10               4.0                % y/y
+
+ Euro area                       Unemployment                   2026-09               6.5                %
+
+ United Kingdom                  Real GDP                       2026-Q3               0.7                % q/q
+
+ United States                   Real GDP                       2024                  2.8                % annual average
+
+Releases available by 29 November 2026. Annualised US quarterly growth differs from the UK and euro-area quarterly basis. Sources BEA,
+ONS and Eurostat.
+
+
+The regional forecast comparison follows on page 5. The UK and US account for the largest downgrades among the
+major developed markets covered here.
+
+
+
+
+Independent research | 29 November 2026                                                                                                  4
+2027 Global Outlook                                                                                                  Ahmet Kayra Sener
+
+
+Forecast construction
+The model uses the October IMF baseline and applies transparent judgemental adjustments by geography and
+metric. The world PPP projection is adjusted separately and does not mechanically aggregate the selected
+countries. All figures are annual averages on the source basis.
+Why exposures differ
+Germany’s public investment supports growth while the energy bill compresses private margins. France and Italy
+face a weaker investment impulse. Japan’s wage income offers an offset to higher import prices. China’s 4.0% base
+case depends on manufacturing resilience against property weakness. India’s 6.8% fiscal-year call assumes
+domestic investment cushions the energy drag.
+Exhibit 3 / A slower recovery in real activity
+ Economy                      2025           2026 IMF              2027 IMF               2027 Independent             Gap pp
+
+ World                        3.5            3.1                   3.4                    3.2                          -0.2
+
+ United States                2.3            2.3                   2.3                    2.0                          -0.3
+
+ Euro area                    1.2            1.1                   1.2                    1.0                          -0.2
+
+ Germany                      0.2            1.3                   1.1                    1.2                          0.1
+
+ France                       0.9            0.4                   0.7                    0.6                          -0.1
+
+ Italy                        0.5            0.8                   0.6                    0.5                          -0.1
+
+ United Kingdom               1.2            1.3                   1.2                    0.8                          -0.4
+
+ Japan                        1.2            0.7                   0.7                    0.8                          0.1
+
+ China                        5.0            4.5                   4.0                    4.0                          0.0
+
+ Canada                       1.9            1.1                   1.7                    1.5                          -0.2
+
+ Australia                    2.0            1.9                   1.6                    1.5                          -0.1
+
+ India                        7.8            7.0                   7.0                    6.8                          -0.2
+
+ Brazil                       2.3            2.2                   1.9                    1.6                          -0.3
+
+ Mexico                       0.5            1.5                   1.8                    1.6                          -0.2
+
+ South Africa                 1.1            1.0                   1.3                    1.3                          0.0
+
+Annual real GDP growth, %. World PPP-weighted. India follows the IMF fiscal-year convention. 2026 and 2027 IMF columns are projections.
+Source IMF October 2026 WEO and Independent estimates.
+
+
+Inflation, capital spending and the policy cycle
+A smaller energy contribution helps annual inflation.                    Monetary transmission
+That relief does not imply a uniform rate path.                          The base path allows near-term Fed and Bank of
+                                                                         England tightening, with US and UK relief later after
+Capital spending and productivity
+                                                                         weaker demand and slower pass-through. The ECB’s
+Construction, power and equipment procurement raise                      deposit rate stays at 2.75% after a small increase as
+demand before productive capacity is available. Tech                     energy risks fade slowly. Japan continues normalisation
+orders, utility connection schedules and capital                         as wage persistence gives the BoJ room. These are
+expenditure guidance can test whether demand                             conditional judgemental paths.
+broadens beyond the largest buyers. Faster adoption
+could raise output and lower unit labour costs. A                        External risks
+spending reversal could depress growth and widen                         A renewed supply disruption would increase import
+spreads at the same time.                                                bills in Europe and Asia and pressure global demand.
+                                                                         Tariffs and trade rerouting can lift landed costs with
+                                                                         weak domestic activity. Monitor the oil path alongside
+                                                                         wages and the dollar so the same inflation signal is not
+                                                                         counted twice.
+
+
+
+Independent research | 29 November 2026                                                                                                   5
+2027 Global Outlook                                                                                                    Ahmet Kayra Sener
+
+
+Exhibit 4 / A falling headline rate can mask sticky services
+ Economy                           2025              2026 IMF                 2027 IMF                  2027 Independent
+
+ World                             4.1               4.7                      4.1                       4.1
+
+ United States                     2.7               3.6                      2.8                       3.0
+
+ Euro area                         2.1               3.1                      2.8                       3.0
+
+ Japan                             3.2               2.0                      2.6                       2.6
+
+ Brazil                            5.0               4.4                      4.1                       4.3
+
+ Mexico                            3.8               3.8                      3.6                       3.8
+
+ United Kingdom                    3.4               3.3                      2.8                       3.6
+
+Annual average, %. Euro area is HICP. US CPI differs from the Fed’s PCE target measure. Source IMF October 2026 WEO and Independent
+estimates.
+
+
+Markets and variant perception
+The base case supports an income allocation. Much of                   Sovereigns and credit
+the US ten-year macro view is already close to public                  Treasury nominal and real curves both carry meaningful
+expectations.                                                          yields at the cutoff. A higher effective sovereign
+                                                                       coupon matters gradually as debt rolls. In credit, a
+Consensus versus price
+                                                                       modest increase in expected loss and spread duration
+The Philadelphia Fed Q4 2027 Treasury median is 4.8%                   can absorb available carry. The Fed’s November
+on a quarter-average basis. J.P. Morgan Asset                          stability report identified tight historical corporate and
+Management’s conditional 4.75%–5.25% range also                        leveraged-loan spreads as of 28 October.
+contains the 4.85% independent research year-end
+point. Goldman Sachs’s 2.8% world figure has an                        Country and currency risk
+unverified aggregation convention. IMF market weights                  Brazil and Mexico face distinct external financing and
+alone put the global figure at 2.8%, so aggregation can                real-rate exposures. BRL or MXN depreciation can
+swamp the apparent disagreement.                                       overwhelm local returns to a USD investor. A
+                                                                       hard-currency sovereign spread still carries issuer and
+                                                                       US-rate risk. Carry from a policy rate is insufficient to
+                                                                       value either sleeve.
+
+Exhibit 5 / The comparable sample is narrow
+ Source               Economy                       Measure                          Horizon                      Value
+
+ GS                   World                         Real GDP                         2027                         2.8%
+
+ SPF                  United States                 Real GDP                         2027                         2.3%
+
+ DBPB                 Germany                       Real GDP                         2027                         1.3%
+
+ BNP                  Germany                       Real GDP                         2027                         1.3%
+
+ JPMAM                United States                 10-year Treasury                 Much of 2027                 4.75–5.25%
+
+ SPF                  United States                 10-year Treasury                 2027-Q4                      4.8%
+
+ OBR                  United Kingdom                Real GDP                         2027                         1.0%
+
+ SEP                  United States                 Fed funds rate                   2027-Q4                      4.1%
+
+Selected public references only. No cross-source mean is reported. World GDP weighting and year-end versus period-average yield
+conventions differ.
+
+
+
+
+Independent research | 29 November 2026                                                                                               6
+2027 Global Outlook                                                                                                          Ahmet Kayra Sener
+
+
+
+The forecast distribution is not the base case
+ Measure                             Base                        Weighted                          Inflation +10 pp
+
+ World GDP                           3.20%                       3.00%                             2.92%
+
+ World CPI                           4.10%                       4.11%                             4.26%
+
+ US GDP                              2.00%                       1.73%                             1.66%
+
+ US CPI                              3.00%                       3.07%                             3.23%
+
+Supplement exhibit A | Scenario-weighted arithmetic, subjective probabilities, not a separate calibrated forecast. The sensitivity transfers 10 pp
+from base to inflation.
+The defining macro risk is that energy and supply shocks sustain inflation while reducing real spending. A benign
+supply recovery would allow lower rates without a contraction. In contrast, an AI investment reversal can weaken
+activity and credit quality simultaneously. The ECB’s November financial stability analysis and IMF October GFSR
+identify the possibility of correlated market and funding stresses.
+External comparison: JPM Asset Management expects bond supply pressures to become less disruptive in 2027
+and favours active income allocation. Barclays Private Bank prefers neutral duration and investment grade. The
+research distinction is an explicit loss budget: an attractive all-in bond yield does not establish attractive spread
+excess return.
+
+Türkiye: disinflation is progress, not yet price stability
+The latest eligible GDP release, on 31 August, recorded                    The central scenario assumes 3.2% real growth in 2027,
+calendar-adjusted second-quarter growth of 2.3% year                       and 24% December inflation against the central bank’s
+on year. October CPI was 29.77%, with monthly                              21% forecast. Restrictive lending conditions and a
+inflation of 2.58%. The CBRT reported services inflation                   slower revival in household demand support the growth
+of 36.6%. The gap between headline and services                            discount; persistent services inflation and dispersed
+inflation is a warning against treating the recent decline                 expectations justify a higher inflation estimate than the
+in annual CPI as a permanent shift in wage and price                       central bank. The 27% annual-average inflation
+setting.                                                                   assumption is separate from the December forecast
+                                                                           and is broadly consistent with the prior IMF 26.5%
+                                                                           projection reproduced in the EM section. These are
+                                                                           proposed judgemental estimates, not fitted
+                                                                           econometric outputs.
+The main upside would be a quicker return of foreign capital and a credible moderation of wage settlements,
+permitting easing without renewed currency pressure. The principal downside is energy-driven import costs and
+premature monetary easing. The current-account balance remains exposed to energy import costs and continued
+access to external funding. The research view is that domestic growth can recover while the currency continues to
+depreciate; those outcomes are not mutually exclusive.
+
+ Türkiye metric                     Observed / official                                        2027 research base
+
+ Real GDP growth                    2.3% Q2 y/y, calendar adjusted                             3.2% annual growth
+
+ CPI                                29.77% Oct y/y                                             24.0% Dec y/y; 27% annual average
+
+ CBRT policy                        36% on 22 Oct                                              29% Dec
+
+ Current account                    External funding risk; CBRT November report                No independent point estimate
+
+ USD/TRY                            50.7871 ECB cross, 27 Nov                                  62.0 end horizon
+
+Türkiye exhibit 1. TURKSTAT Q2 GDP and October CPI; CBRT November inflation report and survey; ECB 27 Nov reference rates.
+Independent forecasts are judgemental. Survey date 9–11 Nov, not market prices..
+
+
+
+
+Independent research | 29 November 2026                                                                                                          7
+2027 Global Outlook                                                                                                  Ahmet Kayra Sener
+
+
+
+The geography of the shock: three different balance sheets
+The 2027 base case of 3.2% global growth is 0.2                       Canada is an instructive comparator. The Bank of
+percentage points below the October IMF projection,                   Canada’s October outlook envisages 2% growth in
+but matches the Bank of Canada’s October global                       2027 while inflation remains above 3% for much of the
+forecast. That agreement is not evidence of unique                    year. The independent 1.5% annual-growth forecast
+forecasting skill. The distinctive position is that the               reflects a more cautious assessment of trade
+capital-market consequences of a slower recovery are                  uncertainty and interest-sensitive demand. Australia
+asymmetric: energy-importing economies face a                         faces the reverse policy problem of domestic inflation
+real-income squeeze, exporters receive a partial                      pressure even as parts of the economy slow. A
+terms-of-trade offset, and heavily indebted                           commodity-exporter label alone is not enough to justify
+governments can face higher funding costs even when                   a duration or currency position.
+demand softens.
+India and Indonesia are both exposed to imported energy, but their monetary decisions point to different
+transmission channels from the US. India’s October hike and Indonesia’s November hike argue against assuming
+synchronised global easing. China’s policy support can stabilise manufacturing and demand for commodities
+without necessarily restoring property-sector investment. The key indicator is the breadth of domestic demand, not
+just the export-growth print.
+
+ External baseline                      2027 reference                                    Independent view / distinction
+
+ IMF, October                           World growth 3.4%; CPI 4.1%                       Growth 3.2%; CPI 4.1%
+
+ Bank of Canada, October                World growth 3.2%; Canada GDP 2.0%                World 3.2%; Canada 1.5%
+
+ OECD, September                        Mexico growth 1.8%                                1.6%; more cautious US demand
+
+ CBRT, November                         Türkiye Dec CPI 21%                               24%; persistent services and FX risk
+
+External projections are dated, not market prices; no consensus average is asserted. Sources: IMF WEO October; Bank of Canada MPR 28
+October; OECD Interim Outlook September; CBRT Inflation Report IV.
+
+
+What the historical growth process can and cannot tell us
+An independently fitted two-step forecast provides a check on the judgemental 2027 paths. For each country,
+annual real GDP growth is computed from IMF International Financial Statistics levels. An ordinary least squares
+AR(1) with an intercept is trained on the available 2006–2025 growth observations (China starts in 2012); the 2026
+and 2027 forecasts are recursive. An expanding-window test compares the same two-year horizon with the trailing
+five-year mean and a last-growth baseline. These are revised historical data, not vintage-specific real-time
+forecasting tests.
+
+ Market              AR(1) 2027           5Y mean            2027 view             AR MAE            Mean MAE            Test n
+
+ US                  2.00%                3.30%              2.0%                  1.50              1.23                11
+
+ UK                  1.29%                3.26%              0.8%                  2.86              2.79                11
+
+ Germany             1.04%                1.01%              1.2%                  1.58              1.44                11
+
+ Japan               0.58%                1.39%              0.8%                  1.30              1.50                11
+
+ Brazil              2.04%                3.35%              1.6%                  2.81              3.01                11
+
+ Mexico              1.40%                2.97%              1.6%                  2.23              2.68                11
+
+ Türkiye             4.81%                5.90%              3.2%                  2.22              2.48                11
+
+ China               6.02%                5.41%              4.0%                  6.41              1.16                5
+
+ India               6.66%                7.99%              6.8%                  3.03              3.11                11
+
+Annual growth in percent; MAE in percentage points. IMF IFS annual real GDP, via FRED series NGDPRXDC[ISO]A; own estimation. Tests
+overlap and are small; India fiscal-year convention is not established across all sources.
+
+The model corroborates US growth near 2.0%; Brazil, Mexico and Japan are directionally close. Türkiye’s statistical
+benchmark is 4.81% versus the 3.2% independent view. Restrictive financing and currency pressure justify testing a
+lower forecast.
+
+
+Independent research | 29 November 2026                                                                                                8
+2027 Global Outlook                                                                                               Ahmet Kayra Sener
+
+
+Türkiye’s 1.61-point judgemental discount is a substantive forecast choice, not an econometric result. China’s
+two-step AR error is 6.41 points versus 1.16 for the trailing mean; reject it as unreliable. Revisit these judgements if
+lending volumes, real wages and domestic demand show a more durable rebound.
+
+
+
+External forecasts: the disagreement is measurable
+A sample of the IMF, OECD, ING and BNP Paribas projections is compared on annual 2027 real GDP where
+conventions are comparable. A median of two to four publicly available estimates is a reference sample, not a
+market consensus. India is not pooled because the BNP fiscal-year convention may differ from other releases. The
+sources were available before the cutoff.
+
+ Economy              IMF Oct          OECD Sep            ING Nov           BNP Nov           View         Sample median
+
+ US                   2.3              2.1                 2.3               2.3               2.0          2.3
+
+ Euro area            1.2              1.0                 1.2               1.6               1.0          1.2
+
+ China                4.0              4.2                 4.5               4.5               4.0          4.3
+
+ UK                   1.2              —                   1.2               1.3               0.8          1.2
+
+ Japan                0.7              —                   1.0               1.2               0.8          1.0
+
+ Germany              1.1              —                   1.1               1.3               1.2          1.1
+
+ Canada               1.7              —                   2.0               —                 1.5          1.9
+
+ Australia            1.6              —                   1.4               —                 1.5          1.5
+
+ India                7.0              —                   6.7               6.9               6.8          —
+
+ Türkiye              —                —                   4.5               —                 3.2          —
+
+ Brazil               1.9              —                   —                 1.3               1.6          1.6
+
+ Mexico               1.8              —                   —                 —                 1.6          —
+
+ France               0.7              —                   —                 0.8               0.6          0.8
+
+ Italy                0.6              —                   —                 0.8               0.5          0.7
+
+Annual real growth, %. IMF October WEO; OECD 23 Sep interim outlook; ING THINK 10 Nov; BNP Paribas 2 Nov. Dashes denote unavailable
+comparable observations. India: horizon caveat.
+The UK is a deliberate downside deviation from the public forecast sample; the higher real financing cost and
+weaker domestic spending are the transmission mechanism. Türkiye’s judgemental slowdown is below ING’s 4.5%
+and the univariate model, while the absence of other comparable forecasts in the selected sample precludes a
+meaningful consensus statistic. The disagreement is a testable view, not an assertion of forecasting superiority. For
+Canada, the lower growth view likewise needs evidence of household and trade sensitivity; a material acceleration
+in demand would weaken the case.
+
+
+02 / Global rates & sovereign bonds
+
+
+Prefer intermediate duration; price fiscal supply
+separately
+The sovereign thesis is not a forecast of a uniform rally. Although the ten-year proxy has a higher central expected
+return than the five-year proxy (5.98% versus 5.72%), the five-year has a materially smaller inflation-state loss and
+lower DV01; its preference is risk-based, not a claim of maximum absolute return. At the observed Treasury curve,
+the five-year proxy offers a modest positive expected edge over the one-year alternative without accepting the
+large inflation-state losses of the thirty-year bond. Long-end exposure is better regarded as conditional recession
+insurance than a default source of income. The UK, Germany and Japan face different issuance and policy
+dynamics; their nominal yields cannot be ranked as USD opportunities without hedge economics.
+
+
+
+Independent research | 29 November 2026                                                                                           9
+2027 Global Outlook                                                                                             Ahmet Kayra Sener
+
+
+
+
+Treasury par yield curve, 25 and 27 November 2026. US Treasury; percentage yields.
+
+
+Choose the point on the curve
+The five-year area earns a better trade-off between                    Valuation
+incremental income and inflation stress than the long
+                                                                       At five years, carry and roll imply a residual four-year
+end in this model.
+                                                                       break-even near 4.78% against the one-year proxy.
+Observed curve                                                         Thirty-year DV01 is about 3.4 times higher. The original
+                                                                       scenario set favours five years; the alternative set on
+On 27 November, Treasury par yields were 4.35% at                      page 33 gives thirty years the higher expected return.
+three months, 4.69% at two years, 4.74% at five years,
+4.94% at ten years and 5.33% at thirty years. The 2s10s
+slope was +25 bp. The 10-year real par yield was 2.79%                 Global comparison
+and the nominal-real gap was 215 bp.                                   The ECB and BoJ policy paths differ from the Fed’s. A
+                                                                       higher expected BoJ policy rate can narrow the
+                                                                       domestic term premium a foreign investor thinks they
+                                                                       are earning once FX hedging and capacity are included.
+                                                                       UK and euro sovereign duration require dated local
+                                                                       curves of compatible conventions before cross-market
+                                                                       position sizing.
+
+Exhibit 1 / Treasury curve snapshots
+ Observed                     3M                1Y                2Y                 5Y               10Y         30Y
+
+ 2024-12-31                   4.37              4.16              4.25               4.38             4.58        4.78
+
+ 2025-12-31                   3.67              3.48              3.47               3.73             4.18        4.84
+
+ 2026-06-30                   3.87              3.98              4.14               4.19             4.44        4.91
+
+ 2026-09-30                   4.20              4.54              4.88               5.09             5.29        5.64
+
+ 2026-10-30                   4.16              4.36              4.56               4.71             4.94        5.31
+
+ 2026-11-25                   4.34              4.56              4.61               4.65             4.85        5.24
+
+ 2026-11-27                   4.35              4.61              4.69               4.74             4.94        5.33
+
+Nominal US Treasury constant-maturity par yields, %. USD. Sources US Treasury 2024–2026 daily curve extracts.
+
+
+
+
+Independent research | 29 November 2026                                                                                       10
+2027 Global Outlook                                                                                                        Ahmet Kayra Sener
+
+
+Exhibit 2 / Real rates account for much of the nominal yield
+ Tenor                       Nominal %                             Real %                         Difference bp
+
+ 5.0Y                        4.74                                  2.58                           216
+
+ 7.0Y                        4.82                                  2.68                           214
+
+ 10.0Y                       4.94                                  2.79                           215
+
+ 20.0Y                       5.36                                  3.05                           231
+
+ 30.0Y                       5.33                                  3.19                           214
+
+27 November 2026. Par nominal minus par real. The gap includes inflation, liquidity, indexation and risk premia. Source US Treasury.
+
+
+Beyond Treasuries: the developed-market curves
+The same macroeconomic regime has different local duration outcomes. The following indicative fitted benchmark
+curves supplement, but are not identical in construction to, US Treasury par yields. No FX-hedged ranking is
+claimed.
+
+ Market                              2Y                  5Y                   10Y                 30Y                  2s10s
+
+ US Treasury                         4.69                4.74                 4.94                5.33                 +25 bp
+
+ UK gilt                             4.75                4.88                 5.21                5.57                 +46 bp
+
+ German Bund                         3.04                3.09                 3.28                3.70                 +24 bp
+
+ Japanese JGB                        1.73                2.06                 2.70                3.96                 +97 bp
+
+27 November 2026, %. US: Treasury par; other curves: bondScovery fitted benchmarks (secondary source, not executable quotes).
+https://bondscovery.com/yield-curves/benchmarks/
+
+United Kingdom                                                            Japan
+The 5.21% fitted ten-year yield reflects a high local                     A steep fitted curve, with 2.70% at ten years and 3.96%
+discount rate. The independent path of 3.75%                              at thirty, is consistent with substantial long-end
+end-2027 Bank Rate favours monitoring intermediate                        exposure. The independent BoJ path reaches 1.75%; a
+gilts, not assuming the OIS gap passes directly into gilt                 faster wage-price cycle or weaker auction demand
+returns. Energy inflation and the supply mix are the                      could impose further losses. Yen hedge costs can
+adverse catalysts.                                                        change the cross-market conclusion.
+
+Euro area
+The 3.28% fitted Bund ten-year yield sits above the
+2.75% independent deposit-rate endpoint. Fiscal
+investment and issuance can sustain the term premium.
+French and Italian spreads should be evaluated
+separately; secondary ten-year benchmarks on 27
+November were 4.71% and 4.32%, respectively.
+Additional benchmark checks: https://countryeconomy.com/bonds; local curve construction and redistribution rights require confirmation
+before external publication.
+
+
+
+
+Independent research | 29 November 2026                                                                                                  11
+2027 Global Outlook                                                                                                       Ahmet Kayra Sener
+
+
+
+Sovereign supply and what forwards can show
+A steep Treasury forward can reflect risky duration                       Fiscal transmission
+supply, expected short rates and liquidity premia.                        The IMF April US consultation projected
+                                                                          general-government debt climbing from 125.8% of
+Curve construction
+                                                                          GDP in 2026 to 128.7% in 2027. With the same
+Linear interpolation fills gaps in semiannual par rates.                  opening stock, the study’s slow pass-through
+Discount factors reprice those par instruments at par.                    illustration reaches 127.9%. Weak nominal growth and
+Annual effective forward rates derive from                                a higher effective coupon raise the combined case to
+discount-factor ratios. Tenor interpolation is an                         132.5% when the primary deficit also widens.
+approximation at longer maturities. Treasury and                          Refinance gradually in the model by stressing the
+risk-free swap forwards have different underlying                         effective coupon separately from the spot curve.
+collateral and supply characteristics.
+                                                                          What to test next
+                                                                          A higher long-end auction concession with anchored
+                                                                          short forwards supports a supply explanation. A
+                                                                          front-end repricing with broader inflation confirms a
+                                                                          policy channel. The matched Kim–Wright model puts
+                                                                          the ten-year premium at 0.89% as of 20 November. Its
+                                                                          remainder is about 4.06%. Compare auction tails, dealer
+                                                                          allocations and balance-sheet run-off before assigning
+                                                                          causal weight.
+
+Exhibit 3 / Treasury-implied forward rates
+ Maturity                             Par %                        Zero %                          1Y forward %
+
+ 1.0Y                                 4.61                         4.66                            4.83
+
+ 2.0Y                                 4.69                         4.75                            4.84
+
+ 5.0Y                                 4.74                         4.80                            5.07
+
+ 10.0Y                                4.94                         5.04                            5.62
+
+ 20.0Y                                5.36                         5.64                            5.31
+
+ 30.0Y                                5.33                         5.51                            —
+
+Interpolated semiannual par bootstrap. Zero and forwards are annual effective rates. 1Y forward starts at stated maturity. These are Treasury
+forwards.
+
+
+Debt service resets with a lag
+A market-yield shock reaches the budget through the                       Reading the four cases
+maturity profile and the primary balance.                                 Slow pass-through lets nominal growth exceed the
+                                                                          effective rate, partly offsetting a 3.5% primary deficit.
+Accounting
+                                                                          Weak nominal growth takes away that offset. The
+The debt ratio evolves with the opening debt stock, the                   combined case also assumes a larger primary deficit.
+difference between the effective interest rate and                        Comparing it with the slow pass-through case isolates
+nominal growth, the primary balance and stock-flow                        the combined cost of weaker growth, higher
+adjustments. Higher policy rates pass through quickly                     refinancing rates and fiscal slippage.
+to bills and floating-rate liabilities. A fixed-rate coupon
+resets only on repayment or refinancing.                                  Investment implication
+                                                                          The illustrative debt paths measure sensitivity rather
+                                                                          than a yield elasticity. A supply-risk conclusion requires
+                                                                          a financing remit, maturity profile and auction evidence.
+                                                                          Use long duration explicitly as a recession hedge where
+                                                                          liquidity and drawdown budgets permit it.
+
+
+
+
+Independent research | 29 November 2026                                                                                                     12
+2027 Global Outlook                                                                                                         Ahmet Kayra Sener
+
+
+Exhibit 4 / The ten-year term premium remains positive in Kim–Wright
+ Model date                       Fitted zero %                          Term premium %                         Residual %
+
+ 2026-10-13                       5.24                                   1.06                                   4.18
+
+ 2026-10-30                       4.93                                   0.91                                   4.02
+
+ 2026-11-20                       4.95                                   0.89                                   4.06
+
+Matched 10-year zero-coupon series THREEFY10 and THREEFYTP10. Residual equals fitted yield less estimated term premium. Latest verified
+20 November. Sources Federal Reserve Board via FRED.
+
+Exhibit 5 / Nominal growth can matter as much as funding cost
+ Scenario                                   2026 debt                  Growth                 Eff. rate                2027 debt
+
+ Slow pass-through                          125.8                      4.7                    3.5                      127.9
+
+ Weak nominal growth                        125.8                      2.7                    3.5                      130.3
+
+ Higher effective coupon                    125.8                      4.7                    4.5                      129.1
+
+ Combined pressure                          125.8                      2.7                    4.5                      132.5
+
+Debt is % GDP. Growth and average effective interest are %. 2026 starting debt is the IMF April Article IV projection. Stress inputs are
+independent research assumptions.
+
+
+A refunding and an annual remit measure different risks
+Supply shocks depend on how much duration a market                           United Kingdom
+must absorb and when investor demand is available.                           The DMO’s £258.6bn net financing requirement equals
+                                                                             £250.6bn gross gilt sales plus £8.0bn net bill financing.
+United States
+                                                                             Versus April, the £7.4bn increase splits into £4.4bn gilts
+The November refunding offered $125bn against                                and £3.0bn bills. Long conventional issuance was
+around $97bn of maturing notes and bonds. The $42bn                          reduced by £7.7bn while medium issuance rose by
+ten-year and $25bn thirty-year offerings carry more                          £7.5bn. The mix shifts risk toward refinancing
+rate sensitivity per dollar than the $58bn three-year.                       frequency rather than mechanically increasing long-end
+Treasury expected to maintain nominal coupon and                             duration supply.
+floating-rate note auction sizes over the next several
+quarters, conditional on projected borrowing needs.                          Decision rule
+                                                                             The appropriate approach is to compare
+                                                                             duration-equivalent issuance and redemptions by
+                                                                             maturity bucket in each market before sizing a
+                                                                             cross-market trade. Compare the current fiscal
+                                                                             forecasts and primary-dealer liquidity. Gross refunding
+                                                                             and gross gilt sales track different periods and should
+                                                                             be interpreted in context.
+
+Exhibit 6 / Issuance volume has to be read with timing and maturity
+ Issuer                       Programme                            Measure                                              Amount bn
+
+ US Treasury                  November refunding                   Gross offerings                                      USD 125
+
+ US Treasury                  November refunding                   Maturities being refunded                            USD 97
+
+ US Treasury                  November refunding                   Approximate new private cash                         USD 28
+
+ UK DMO                       FY 2026–27                           Planned gross gilt sales                             GBP 250.6
+
+ UK DMO                       FY 2026–27                           Revised net financing requirement                    GBP 258.6
+
+ UK DMO                       FY 2026–27                           Increase in planned gross gilt sales                 GBP 4.4
+
+US figures cover one refunding. UK figures refer to an annual financing remit. Gross values and net financing requirements have different
+definitions. Sources US Treasury and UK DMO.
+
+
+
+
+Independent research | 29 November 2026                                                                                                     13
+2027 Global Outlook                                                                                                    Ahmet Kayra Sener
+
+
+
+Historical diagnostics and downside
+The strongest rival to adding duration is that the recent               Scenario judgement
+fiscal and inflation shocks can recur together.                         Disinflation rewards longer duration. The adverse state
+                                                                        assumes 6.05% at ten years and 6.60% at thirty, with
+Historical challenge
+                                                                        the real financing channel and term-premium risk
+Calendar-year holdouts from 2022 to 2025 test both an                   moving together. Inflation and supply can raise nominal
+unchanged curve and an income-only benchmark                            yields even if the growth forecast weakens.
+against reconstructed returns. The 2022 rate reset
+dominates long-end forecast error. The 2025 five-year                   Execution condition
+and ten-year reconstructions beat their curve                           A specific bond requires dirty price, coupon schedule,
+benchmarks by 2.53 and 3.34 pp. Four adjacent years                     bid/offer, settlement, tax and reinvestment detail.
+reveal sensitivity to curve shape and cannot establish a                Constant maturities anchor a research proxy.
+stable forecasting edge.                                                Bond-level valuation remains on the underwriting
+                                                                        checklist.
+
+Exhibit 7 / Longer duration amplifies errors in a frozen curve
+ Year              5Y recon.                    5Y benchmark                  10Y recon.                   10Y benchmark
+
+ 2022              -9.19                        1.78                          -16.49                       1.69
+
+ 2023              4.22                         3.56                          3.87                         3.67
+
+ 2024              2.08                         3.53                          -1.00                        3.88
+
+ 2025              7.11                         4.58                          8.16                         4.82
+
+Synthetic USD nominal returns, %. The benchmark is the unchanged opening curve with rolldown. Four year-end holdouts, 2022–2025. Source
+US Treasury and Independent estimates.
+
+Exhibit 8 / Income and frozen curves have similar errors
+ Tenor               Periods                   Curve MAE pp                 Carry MAE pp                  Worst return %
+
+ 1Y                  4                         0.00                         0.00                          0.34
+
+ 2Y                  4                         1.38                         1.26                          -3.18
+
+ 5Y                  4                         3.90                         3.78                          -9.19
+
+ 10Y                 4                         6.65                         6.61                          -16.49
+
+ 30Y                 4                         12.22                        12.42                         -33.83
+
+MAE is the mean absolute deviation from the reconstructed return. Carry benchmark uses coupon plus reinvestment less cost. Small
+consecutive annual sample.
+
+
+European spreads and the rest of the developed world
+A common ten-year snapshot separates euro-area sovereign credit and fragmentation from the level of global
+rates. France trades above Italy and Spain at the cutoff; this is a market observation, not a ranking of
+creditworthiness. The ECB identifies fiscal and energy risks as contributors to the long-end sell-off. The test is
+whether relative spread compensates for the next funding shock, not whether a bond has a high nominal yield.
+
+ Market                            10Y yield                        Spread vs Bund                            Date
+
+ Germany                           3.27%                            —                                         27 Nov
+
+ France                            4.71%                            144 bp                                    27 Nov
+
+ Italy                             4.32%                            105 bp                                    27 Nov
+
+ Spain                             3.85%                            58 bp                                     27 Nov
+
+ Australia                         4.85%                            Not comparable                            27 Nov
+
+ Canada                            3.70%                            Not comparable                            27 Nov*
+
+
+
+
+Independent research | 29 November 2026                                                                                              14
+2027 Global Outlook                                                                                                            Ahmet Kayra Sener
+
+
+Exhibit 9 | Secondary benchmark yields: countryeconomy.com/bonds (Germany, France, Italy, Spain, Australia); Investing.com government
+bonds (Canada 3.698%, rounded). *Canada source trading date 27 Nov. Not the fitted curves in the earlier exhibit; conventions and rights
+require confirmation.
+
+A transparent spread stress
+ Relative spread change                       France: 144 bp                      Italy: 105 bp                      Spain: 58 bp
+
+ -25 bp                                       3.44%                               3.05%                              2.58%
+
+ +0 bp                                        1.44%                               1.05%                              0.58%
+
+ +25 bp                                       -0.56%                              -0.95%                             -1.42%
+
+ +50 bp                                       -2.56%                              -2.95%                             -3.42%
+
+Exhibit 10 | Illustrative 12-month spread excess return = opening spread − 8 × spread change (in percentage points). Equal assumed spread
+duration 8 years, no default, costs, convexity, hedging or roll. Not a forecast or executable trade.
+At +25 bp of relative widening, all three illustrations lose money versus the Bund. France offers the largest carry
+cushion but has the greatest observed opening premium. Neither statement demonstrates that French risk is
+mispriced. For Canada and Australia, differing central-bank paths and CAD/AUD hedge carry prevent a direct USD
+ranking.
+External challenge: ECB Financial Stability Review, November 2026:
+https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.et.html; JPM Asset Management, 16
+Nov 2026:
+https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/investment-outlook/active-bond-investing-outlook/
+
+
+Local-rate targets: a conditional valuation range
+A policy forecast is not a sovereign yield forecast. The following local ten-year scenarios are explicitly judgemental
+research assumptions: the base case applies a local change consistent with the direction of the independent policy
+path, while the adverse state adds an inflation and fiscal premium. They are not independently estimated term
+premia or live forwards.
+
+ Market               Entry 10Y                Base target               Disinflation                Inflation                Recession
+
+ UK                   5.21%                    4.96%                     4.36%                       6.11%                    4.11%
+
+ Germany              3.28%                    3.28%                     2.73%                       4.03%                    2.48%
+
+ Japan                2.70%                    2.95%                     2.45%                       3.45%                    2.35%
+
+Exhibit 11 | Proposed 2027 year-end nominal targets; fitted entries as in earlier exhibit. All non-US targets are illustrative stress assumptions,
+not consensus forecasts.
+
+The high-gilt-income thesis has a plausible counterargument: longer-dated borrowing may remain costly even if
+Bank Rate falls. J.P. Morgan AM prefers the UK front end and core euro duration, while Barclays Private Bank
+favours neutral duration. These views motivate testing intermediate duration, not treating rate cuts as a sufficient
+catalyst.
+External views, 16 November 2026:
+https://am.jpmorgan.com/gb/en/asset-management/liq/insights/market-insights/investment-outlook/active-bond-investing-outlook/ ;
+https://privatebank.barclays.com/insights/outlook-2027-11-2026/the-debt-fairy-tale-brings-repricing-opportunities/
+
+
+Türkiye: the refinancing burden matters more than the headline debt
+ratio
+The Treasury’s 30 October financing programme places                        The sovereign credit distinction is therefore important:
+EU-defined general government debt at 22.3% of GDP                          a lower debt ratio improves capacity to absorb shocks,
+in Q2 2026. That comparatively low stock ratio is                           whereas falling policy rates only improve financing cost
+encouraging, but it masks the cash-flow cost of high                        as debt rolls. A USD Eurobond can be analytically
+nominal rates. Planned 2027 interest payments are                           preferable to an unhedged lira bond for a USD
+almost equal to principal redemptions. Domestic cash                        mandate, but its spread and legal terms must establish
+borrowing in January–October 2026 averaged 32.5                             the relative value. The Treasury’s planned $13bn
+months of maturity and 34.3% cost; fixed-rate lira                          international issuance in 2027 is a supply consideration
+borrowing averaged 38.4%. Short refinancing horizons                        rather than an automatic signal to buy.
+expose debt service to the policy path.
+
+
+Independent research | 29 November 2026                                                                                                              15
+2027 Global Outlook                                                                                                         Ahmet Kayra Sener
+
+
+ Cash financing, TRY bn                                      2026 estimate                                 2027 plan
+
+ Total debt service                                          6,222.0                                       7,921.9
+
+ Principal                                                   3,495.4                                       3,948.5
+
+ Interest                                                    2,726.6                                       3,973.3
+
+ Domestic borrowing                                          4,853.5                                       6,761.7
+
+ External borrowing                                          549.1                                         816.8
+
+Türkiye exhibit 2. Ministry of Treasury and Finance, 2027 Treasury Financing Program, 30 Oct 2026. Cash basis; programme, not realised 2027
+expenditure. Interest rises 45.7% in nominal terms; total debt service rises 27.3%.
+
+
+International duration: the exchange rate is the hurdle
+A 5-year local bond yield is not a USD return forecast. A transparent carry-only comparison deliberately excludes
+repricing, rolldown and hedging, making the currency hurdle visible. Canada’s official 26 November benchmark
+curve was 3.23% at two years, 3.40% at five and 3.64% at ten years. The spread over the policy rate is consistent
+with a premium for inflation and funding uncertainty, but Canada needs a more constructive FX or local-price path
+to match USD cash than the UK does in this simplified comparison.
+
+ Market                             5Y yield %                            FX depreciation allowance vs USD cash
+
+ US                                 4.74                                  +0.08%
+
+ UK                                 4.88                                  +0.21%
+
+ Germany                            3.09                                  -1.50%
+
+ Japan                              2.06                                  -2.49%
+
+ Canada                             3.40                                  -1.20%
+
+ Australia                          4.51                                  -0.14%
+
+Illustrative carry-only screen: (1+local yield−5 bp)/(1+4.61%)−1; positive = local-per-USD FX can rise by that amount, negative = appreciation
+required. US row is carry comparison only, no FX exposure. Canada 26 Nov official benchmark; UK/Germany/Japan 27 Nov secondary fitted
+values; Australia 27 Nov secondary benchmark. Not executable returns or a hedged valuation.
+
+The distinction from an indiscriminate global duration recommendation is important. UK intermediate maturities
+have a small carry cushion before currency effects; Japan does not. The counterargument is that a stronger yen or a
+decline in Japanese yields could dominate the starting-income gap. That is exactly why an unhedged global
+allocation cannot be justified by the nominal yield ranking. The next investment decision should be based on
+matched forwards, not a forecast of exchange rates treated as a hedge quote.
+
+France: a spread can be generous without being cheap
+The ECB’s November Financial Stability Review identifies fiscal risks and more price-sensitive holders of sovereign
+bonds. France’s higher yield relative to Germany is therefore not necessarily a bargain. Under the report’s
+eight-year spread-duration screen, the observed indicative 144 bp spread is consumed by only 18 bp of further
+widening. A 25 bp shock produces negative excess return even before default, liquidity or hedging costs. Italy’s
+corresponding cushion is about 13 bp and Spain’s about 7 bp. This favours selective exposure rather than a blanket
+euro-area peripheral trade. The countercase is a credible fiscal consolidation that compresses the risk premium; a
+stable spread alone is not proof of a structural improvement.
+Spread break-even = indicative spread / assumed spread duration of 8 years. Source: preceding 27 Nov benchmark exhibit; ECB Financial
+Stability Review, November 2026. Scenario approximation, not security-specific valuation.
+
+
+
+Global valuation: a matched-maturity comparison
+The next screen reprices a synthetic ten-year par instrument in 17 sovereign markets under the same four yield
+changes: unchanged, −75 bp, +100 bp and −125 bp. This intentionally controls for maturity and isolates starting
+yield, cash-flow convexity and currency funding. It is a sensitivity exercise, not a country-specific expected-yield
+forecast. The model pays semiannual coupons, reinvests the first at the policy proxy, reprices the remaining nine
+years at the scenario yield and deducts 10 bp cost. All probabilities match the common 50/20/20/10 scenario
+weights.
+
+
+Independent research | 29 November 2026                                                                                                      16
+2027 Global Outlook                                                                                                         Ahmet Kayra Sener
+
+
+ Market             10Y yield           Local base          Local +100bp          USD hedge proxy                 USD hedge proxy
+                                                                                  weighted                        +100bp
+
+ US                 4.94%               4.89%               -2.01%                5.57%                           -2.01%
+
+ UK                 5.19%               5.14%               -1.68%                5.69%                           -1.80%
+
+ Germany            3.27%               3.19%               -4.22%                5.33%                           -2.93%
+
+ France             4.71%               4.64%               -2.32%                6.75%                           -1.01%
+
+ Italy              4.32%               4.25%               -2.83%                6.36%                           -1.53%
+
+ Spain              3.85%               3.77%               -3.45%                5.90%                           -2.15%
+
+ Japan              2.64%               2.55%               -5.07%                5.99%                           -2.61%
+
+ Canada             3.70%               3.62%               -3.65%                5.75%                           -2.35%
+
+ Australia          4.85%               4.81%               -2.11%                4.52%                           -3.02%
+
+27 Nov 2026 observations except Canada vendor date 28 Nov; secondary benchmark observations are indicative, not synchronised executable
+marks. US official Treasury. Source links in references. Currency conversion assumes a one-year policy-rate parity proxy and full conversion of
+realised proceeds; no forward basis, credit default, margin, tax or liquidity costs.
+
+ Market                10Y yield          Local base          Local +100bp          USD hedge proxy                USD hedge proxy
+                                                                                    weighted                       +100bp
+
+ India                 7.26%              7.26%               1.00%                 6.21%                          -0.56%
+
+ Mexico                9.29%              9.34%               3.56%                 7.44%                          1.24%
+
+ Türkiye               34.97%             38.02%              35.38%                5.59%                          3.40%
+
+ Poland                6.11%              6.07%               -0.50%                6.85%                          -0.38%
+
+ Brazil                14.36%             14.75%              9.96%                 5.21%                          0.42%
+
+ South Africa          8.76%              8.81%               2.91%                 5.95%                          -0.33%
+
+ China                 1.59%              1.50%               -6.48%                4.96%                          -4.06%
+
+ Indonesia             7.75%              7.77%               1.63%                 6.20%                          -0.41%
+
+27 Nov 2026 observations except Canada vendor date 28 Nov; secondary benchmark observations are indicative, not synchronised executable
+marks. US official Treasury. Source links in references. Currency conversion assumes a one-year policy-rate parity proxy and full conversion of
+realised proceeds; no forward basis, credit default, margin, tax or liquidity costs.
+The comparison changes the interpretation of high                        Across developed markets the US, UK and Japan all
+carry. The Turkish 10-year benchmark starts near 35%,                    warrant consideration under different risk budgets.
+but after an assumed 36% local funding rate the                          Australia’s high domestic funding rate reduces the
+USD-equivalent weighted return falls into the                            hedge-proxy advantage despite a substantial nominal
+mid-single digits. Mexico ranks strongly in this                         yield. China’s low nominal yield becomes more
+deliberately uniform shock; that does not establish a                    comparable once the assumed funding differential is
+trade because Mexican political, inflation and spread                    considered; this does not capture capital controls or
+risk are not represented by the same shocks as                           onshore/offshore basis. Brazil, Indonesia, India, Poland
+Germany. France’s premium is likewise not free income:                   and South Africa are included as first-pass comparisons,
+an additional sovereign-spread widening of                               not equally liquid securities. Specific instrument pricing,
+approximately 18 bp would consume its one-year                           local access, currency basis and credit-loss underwriting
+spread advantage over Germany in the earlier duration                    remain gates.
+test. The preference is selective rather than a
+nominal-yield ranking.
+
+
+FX: replace an untested hedge assumption with a market diagnostic
+A dated public indicative forward snapshot permits a direct check on the policy-rate parity approximation. Convert
+the EUR crosses into local currency per USD at the same snapshot time; the ratio of spot to 12-month forward
+gives the USD conversion multiplier for predetermined local proceeds. The comparison below is calculated from
+the published snapshot, not a dealer quote.
+
+
+
+Independent research | 29 November 2026                                                                                                     17
+2027 Global Outlook                                                                                                 Ahmet Kayra Sener
+
+
+ Currency               Market conversion multiplier                Policy proxy multiplier                Difference pp
+
+ EUR                    1.0165                                      1.0134                                 +0.31
+
+ GBP                    0.9993                                      0.9988                                 +0.05
+
+ CNY                    1.0307                                      1.0259                                 +0.48
+
+ PLN                    1.0040                                      1.0012                                 +0.27
+
+ CAD                    1.0164                                      1.0134                                 +0.30
+
+ AUD                    0.9981                                      0.9907                                 +0.74
+
+ JPY                    1.0317                                      1.0259                                 +0.58
+
+ BRL                    0.9287                                      0.9132                                 +1.55
+
+Derived from ECR Research 27 Nov 2026 12:10 indicative FX and forward snapshot, and policy proxies used above. Cross-rates from the same
+snapshot; raw source is not redistributed as a market-data feed.
+
+The discrepancy demonstrates why assuming covered-interest parity from overnight policy rates is insufficient. A
+term forward is priced from term funding, basis and market liquidity. A real hedge normally covers a fixed principal
+or scheduled cash flows; uncertain terminal proceeds cannot be fully hedged ex ante. With an initial-principal
+hedge, the residual bond profit still converts at the future spot rate. No dealer bid/offer, margin or credit line was
+obtained. For Türkiye and Mexico the dated forward snapshot does not supply a matched pair; retain the policy
+proxy solely as a sensitivity.
+
+Named securities: observations versus executable marks
+A 27 November Bundesbank reference-price observation for the German 3% August 2036 bond (DE000BU2Z072)
+and a same-day delayed indicative valuation for the UK 4.25% July 2034 gilt (GB00BQC82C90) establish a
+reproducible instrument-level pricing check. They are different maturities and are not a duration-neutral
+relative-value trade. The recent Turkish EUR 5.85% November 2034 issue remains a primary-issue valuation
+reference; the available secondary pages returned inconsistent timestamps and have not been used as 27
+November prices. The US 5% November 2036 Treasury note is anchored to its official 10 November auction rather
+than a verified 27 November market mark. The named-price source observations and dates are preserved in the
+private audit; redistribution rights for third-party quotations require confirmation.
+
+
+03 / The Policy Gap
+
+
+Policy expectations are not unbiased forecasts
+The most useful divergence is sterling, where the independent end-2027 rate lies below both a dated survey and a
+dated OIS endpoint. A receiver position is still not established: the discrepancy is a signal for further pricing, not
+evidence of free expected return. For Japan, the risk is continued policy normalisation; for the Fed, the risk is that
+inflation and growth surprise in the same direction. Türkiye is a different credibility problem: the speed of easing
+must be compatible with household expectations and external funding.
+
+A policy gap is most informative when the date, rate convention and settlement horizon match. A survey
+disagreement may reflect a different economic outlook; a forward gap also contains risk premia and funding effects.
+This distinction matters most for sterling and Türkiye: a plausible macro forecast is not by itself a tradable
+mispricing.
+
+
+
+
+Independent research | 29 November 2026                                                                                              18
+2027 Global Outlook                                                                                                   Ahmet Kayra Sener
+
+
+
+Sterling is the cleanest comparison
+The independent end-2027 rate forecast is 25 bp                        Reaction function
+below the surveyed median and about 115 bp below                       The UK base allows one 25 bp increase to 4.25% as the
+the dated OIS endpoint.                                                energy shock peaks, then two late cuts. Headline
+                                                                       inflation can be elevated at mid-year even if weakening
+Like-for-like horizon
+                                                                       pay and retail demand permit relief later. The Bank’s
+Bank of England respondents surveyed 21–23 October                     central projection allowed inflation near 5% in
+gave an end-Q4 2027 median of 4.00% and IQR of                         mid-2027. The independent annual-average 3.6%
+3.75%–4.25%, with 79 replies. The Bank’s OIS curve                     assumes a sharper unwind than a persistent energy
+was averaged over 15 working days to 27 October.                       scenario.
+Both reference the end of 2027, but the inputs have
+different time windows and statistical meanings.                       Why the premium can persist
+                                                                       Hedgers can pay for protection against a right-tail
+                                                                       policy outcome. Different probabilities, collateral,
+                                                                       liquidity and basis also affect the gap. Comparing the
+                                                                       survey median with a price does not identify a
+                                                                       structural term premium.
+
+Exhibit 1 / Sterling’s three year-end benchmarks
+ Evidence class                         Reference                                End-2027                 Vs Independent
+
+ Market-implied                         BoE forward OIS                          ≈4.90%                   +115 bp
+
+ Survey                                 BoE respondent median                    4.00%                    +25 bp
+
+ Independent forecast                   Independent estimates                    3.75%                    0 bp
+
+OIS is a 15-working-day average to 27 October. Survey fieldwork 21–23 October, n=79 at horizon. The priced gap is approximate and an
+endpoint comparison.
+
+
+Divergent policy paths
+The headline forecast level matters less than how each                 US comparison
+central bank responds to domestic second-round                         October FOMC minutes describe futures assigning high
+effects.                                                               probabilities to one hike by year-end 2026 and two
+                                                                       more by summer 2027. The research path adds two
+Federal Reserve and ECB
+                                                                       through Q1 and then cuts in late 2027. The October
+The Fed’s October midpoint was 3.875%. Core PCE at                     Desk survey implies 4.375% at end-2027, 25 bp above
+3.3% y/y and Q3 momentum motivate two                                  the research forecast. The September official median
+quarter-point increases by Q1, with one late reversal.                 was 4.1%, close to the research 4.125%. The October
+The ECB held its deposit facility at 2.50% in October.                 record gives a directional futures comparison and no
+Elevated HICP motivates one precautionary increase,                    identical endpoint quote.
+while tighter financing limits the case for more.
+
+Japan, Canada and Australia
+Japan’s wage-price cycle supports gradual movement
+from 1.25% to 1.75%. The Bank of Canada’s October
+increase to 2.50% and the RBA’s November rise to
+4.85% precede different paths as rate-sensitive
+households absorb earlier tightening. Brazil retains a
+large nominal buffer, allowing gradual cuts under
+benign inflation and fiscal assumptions.
+
+
+
+
+Independent research | 29 November 2026                                                                                                19
+2027 Global Outlook                                                                                                      Ahmet Kayra Sener
+
+
+Exhibit 2 / Independent 2027 policy paths
+ Policy rate                               Observed                Q1                 Q2                 Q3                 Q4
+
+ Fed                                       3.875                   4.375              4.375              4.375              4.125
+
+ ECB                                       2.5                     2.75               2.75               2.75               2.75
+
+ Bank of England                           4                       4.25               4.25               4.25               3.75
+
+ Bank of Japan                             1.25                    1.5                1.5                1.75               1.75
+
+ Bank of Canada                            2.5                     2.75               2.75               2.75               2.5
+
+ Banco Central do Brasil                   13.75                   13.25              12.75              12.25              11.75
+
+ Reserve Bank of Australia                 4.85                    5.1                5.1                4.85               4.6
+
+ Banco de México                           6.25                    6.25               6                  5.75               5.75
+
+Quarter ends, %. Observed decisions October–November 2026. Fed uses the target midpoint. ECB uses the deposit facility. Sources central
+bank releases and Independent estimates.
+
+
+What would close the UK gap
+The benchmark is a dated diagnostic. Position                             Invalidation
+underwriting depends on the current SONIA forward                         Escalate review if services CPI remains at or above 4%
+and the shape of the inflation tail.                                      and private regular pay at or above 4.5% across
+                                                                          successive releases, with higher energy pass-through.
+Catalysts
+                                                                          The research inflation state ends at 5.25%, or 35 bp
+Monthly UK services CPI, private regular pay, new                         above the historical OIS benchmark. A broad and
+settlements and vacancies test the second-round                           sustained demand contraction would shift the
+hypothesis. Energy forwards can change near-term                          distribution in the opposite direction.
+headline expectations before scheduled CPI releases. A
+sequence of softer wage data plus resilient activity                      Underwriting conditions
+would support receiving late-2027 UK rates after fresh                    Price a matched start and end date, calculate
+pricing.                                                                  floating-leg basis, discount and collateral terms, and
+                                                                          size by DV01 and margin liquidity. Maintain a live
+                                                                          comparison against survey and inflation compensation
+                                                                          with separate timestamps. The expected policy
+                                                                          endpoint alone cannot establish expected swap return.
+
+Exhibit 3 / The risk premium survives in the inflation tail
+ Scenario                                          Independent terminal %                      Independent minus OIS bp
+
+ Base                                              3.75                                        -115
+
+ Disinflationary expansion                         3.25                                        -165
+
+ Inflation and fiscal shock                        5.25                                        35
+
+ Recession and stress                              2.75                                        -215
+
+Changes from a fixed historical benchmark of approximately 4.90%. This is a policy diagnostic. Swap P&L requires a current forward quote,
+conventions and discounted cash flows.
+
+
+
+
+Independent research | 29 November 2026                                                                                                     20
+2027 Global Outlook                                                                                                        Ahmet Kayra Sener
+
+
+
+The survey path and the reaction function
+ Horizon                         Survey median                      IQR                            Independent comparison
+
+ Feb MPC                         4.25%                              4.25–4.25%                     Q1 4.25%
+
+ Jun MPC                         4.25%                              4.25–4.50%                     Q2 4.25%
+
+ Sep MPC                         4.25%                              4.00–4.50%                     Q3 4.25%
+
+ End-2027 Q4                     4.00%                              3.75–4.25%                     Q4 3.75%
+
+ Neutral                         3.50%                              3.25–3.50%                     Not independent estimate
+
+Supplement exhibit A | MaPS November 2026; 80 replies to meeting questions, 79 end-Q4, 77 neutral. Survey modal expectations; quarter-end
+independent path vs meeting dates is directional only except end-Q4.
+https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-november-2026
+
+A neutral-rate estimate is uncertain, but the survey median suggests the independent endpoint remains slightly
+restrictive in nominal terms. The Bank’s projected mid-2027 inflation peak makes early easing difficult to justify;
+the independent path assumes policy stays restrictive through Q3 before wage and demand indicators soften. A
+higher neutral rate or persistent second-round inflation shifts that conclusion.
+The survey assigns greatest mean importance to energy developments (30.3%) in near-term policy expectations.
+This reinforces the need to distinguish a temporary energy price-level shock from durable wage and price-setting
+effects. The independent forecast should be revised if services inflation and pay growth remain elevated across
+releases.
+
+A weighted diagnostic and dated decision calendar
+ Regime                                      Weight                    UK terminal                         Gap vs 4.90%
+
+ Base                                        50%                       3.75%                               -115 bp
+
+ Disinflation                                20%                       3.25%                               -165 bp
+
+ Inflation/fiscal                            20%                       5.25%                               +35 bp
+
+ Recession                                   10%                       2.75%                               -215 bp
+
+ Weighted                                    100%                      3.85%                               -105 bp
+
+Supplement exhibit B | Subjective terminal-rate distribution. +10 pp inflation weight from base raises weighted terminal to 4.00%. This
+calculation is not swap valuation.
+
+ Quarter                      Confirmed 2027 MPC dates                             Research test
+
+ Q1                           4 Feb / 18 Mar                                       Inflation and wage pass-through
+
+ Q2                           29 Apr / 17 Jun                                      Energy peak, activity and labour
+
+ Q3                           29 Jul / 16 Sep                                      Services disinflation persistence
+
+ Q4                           4 Nov / 16 Dec                                       Room for late easing
+
+Supplement exhibit C | Bank of England calendar, as listed before cutoff.
+https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+For the remaining central banks, the report’s paths are independent judgemental forecasts. Comparable OIS
+endpoints, meeting probabilities, estimated reaction functions and neutral-rate ranges are incomplete; do not infer
+mispricing from those paths alone.
+
+
+
+
+Independent research | 29 November 2026                                                                                                   21
+2027 Global Outlook                                                                                                       Ahmet Kayra Sener
+
+
+
+CBRT: ease slowly enough to preserve the real-rate buffer
+The CBRT reduced its repo rate from 37% to 36% on                         The divergence matters because households and
+22 October. The November 12-month expectation of                          businesses set wages, prices and deposit choices. A
+24.04% implies a simple 11.96 percentage-point policy                     declining market-participant inflation expectation alone
+buffer, or 9.64% using (1.36/1.2404) − 1. Neither is an                   is insufficient evidence that inflation is anchored. The
+investable real bond yield: future policy rates will vary                 November governor briefing reported gross reserves of
+and the survey is not a traded inflation curve.                           $161bn on 6 November versus $210bn on 27
+Household expectations of 43.24% imply a very                             February; net reserves excluding swaps fell to $28bn.
+different real-rate assessment; firms expect 31.70%.                      Gold valuation explains part of the gross reduction but
+                                                                          the net reserve decline reinforces caution. A policy-rate
+                                                                          cut that triggers deposit substitution can undermine the
+                                                                          intended disinflation.
+ Policy / CPI                          2026 observed                  Q1 2027               Q2               Q3                Q4
+
+ CBRT rate, %                          36.0                           34.0                  32.0             30.0              29.0
+
+ 2027 December CPI, %                  29.77 Oct y/y                  —                     —                —                 24.0
+
+Türkiye exhibit 3. Independent quarterly policy path, judgemental. The CBRT’s 21% end-2027 inflation forecast provides a dated official
+comparator. The independent policy path is not an OIS-implied gap; no matched market forward has been verified.
+
+
+
+
+Türkiye exhibit 4. CBRT sectoral inflation expectations, November 2026. Source: CBRT release, 23 November. Different respondent
+populations, not market prices.
+The proposed path would be reconsidered if successive monthly inflation readings and services inflation fall faster
+while net reserves recover. Conversely, renewed reserve losses or a widening gap between household and market
+expectations would justify holding rates higher. The key policy judgement is that the marginal benefit of a faster cut
+is smaller than the cost of a renewed credibility shock.
+
+Asia and Africa: the disinflation cycle is not synchronised
+ Central bank                       Observed policy                  Date                2027 research stance
+
+ RBI, India                         5.50%                            7 Oct               Watch for inflation generalisation; no early
+                                                                                         easing assumption
+
+ Bank Indonesia                     6.00%                            18 Nov              FX stability can delay easing
+
+ SARB, South Africa                 7.25%                            19 Nov              Disinflation possible; energy tail constrains cuts
+
+ CBRT, Türkiye                      36.00%                           22 Oct              Gradual easing conditional on expectations
+
+ BCB, Brazil                        13.75%                           4 Nov               Real buffer, fiscal risk limits duration
+
+Primary central-bank statements. The stances are qualitative research judgements, not OIS-implied paths. SARB’s November QPM indicates
+6.39% for end-2027; model projection, not a commitment.
+
+South Africa’s adverse fuel scenario would require additional hikes; Indonesia has tightened to support its currency.
+Türkiye’s much larger nominal rate buffer coexists with higher inflation uncertainty. These policy paths require
+separate tests of domestic inflation and exchange-rate transmission.
+
+
+Independent research | 29 November 2026                                                                                                   22
+2027 Global Outlook                                                                                                        Ahmet Kayra Sener
+
+
+04 / Global credit markets
+
+
+
+Income is not the same as compensation for credit
+risk
+The essential distinction is between the yield on a bond and the spread paid for bearing its credit risk.
+
+
+The defensive stance is a conditional underwriting                        The strongest counterargument is resilient earnings and
+view, not a finding that all credit is overvalued. A                      stable refinancing access. If inflation and recession risks
+solvent borrower may still deliver a negative excess                      fall, the break-even spread declines; the credit stance is
+return when spreads widen. With fiscal issuance, AI                       conditional on the scenario distribution rather than a
+financing and refinancing competing for capital, favour                   permanent negative view. Shorter-duration investment
+issuer selection and shorter spread duration when                         grade can be a more defensible research candidate than
+observed compensation clears the relevant hurdle.                         long-duration or lower-quality credit, but actual
+                                                                          spreads, covenant terms and liquidity determine the
+                                                                          opportunity.
+
+
+
+
+Research model hurdles, not licensed index observations. Scenario weights and assumptions are shown below.
+
+
+What spread income buys
+The model estimates one-year excess return against matched government duration as opening spread less
+expected default cash loss, spread-duration loss and trading cost. A negative hurdle in the disinflation scenario
+reflects gains from assumed spread tightening. It is not a negative probability of default.
+Exhibit 1 / Reconstructed model inputs
+ Scenario                 Weight         IG loss         IG Δ OAS         IG hurdle          HY loss         HY Δ OAS          HY hurdle
+
+ Base                     50%            12              +10              80                 180             +25               287.5
+
+ Disinflation             20%            6               −15              −76                120             −55               −52.5
+
+ Inflation/fiscal         20%            30              +65              428                300             +165              897.5
+
+ Recession                10%            60              +130             848                480             +425              1,987.5
+
+ Weighted                 100%           —               —                195.2              —               —                 511.5
+
+All spread, loss and hurdle inputs in bp. IG spread duration 6 years and cost 8 bp; HY duration 3.5 years and cost 20 bp. Reconstructed
+assumptions reproduce all original hurdles; inputs are reconstructed assumptions, not independently calibrated estimates.
+Hurdle = default loss + spread duration × change in spread + trading cost. Weighted spread widening is 28 bp for IG
+and 77 bp for HY; weighted default losses are 19.2 bp and 222 bp. The weighted threshold is sensitive to the
+assumed probability and severity of the adverse states.
+
+
+
+
+Independent research | 29 November 2026                                                                                                    23
+2027 Global Outlook                                                                                                           Ahmet Kayra Sener
+
+
+Sensitivity to the distribution
+ Probability change vs base                                            IG hurdle                            HY hurdle
+
+ Central                                                               195.2                                511.5
+
+ +10 pp inflation, −10 pp base                                         230.0                                572.5
+
+ +10 pp recession, −10 pp base                                         272.0                                681.5
+
+ +10 pp disinflation, −10 pp base                                      179.6                                477.5
+
+Independent model, bp. First-order spread return only; no convexity, migration, optionality or financing adjustment.
+
+
+Refinancing and the maturity window
+A maturity wall is a timing problem, not simply a stock of debt. A borrower with a 2028 maturity and committed
+liquidity can withstand a short spread shock; a borrower rolling debt in the next quarter may not. Compare free
+cash flow after maintenance capex with interest expense at the refinancing coupon.
+
+ Indicator                                                               Reference period                              Value
+
+ Market-based financing instruments: debt maturing                       By end-2027                                   6–11%
+
+ Same measure, cumulative                                                By end-2028                                   13–20%
+
+ US private-credit default rate (Fitch via BoE)                          12m to Sep 2025                               5.4%
+
+ Same measure                                                            12m to Jun 2026                               6.0%
+
+ Same measure                                                            12m to Sep 2026                               6.3%
+
+Bank of England Financial Stability Report, November 2026; maturity ranges across instrument types, not global market totals; private-credit
+defaults are not directly comparable to public HY default definitions.
+https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026
+
+Issuer sensitivity: illustrative refinancing
+ Debt refinancing                       Old coupon                    New coupon                     Extra annual interest
+
+ £100m                                  4%                            6%                             £2m
+
+ £100m                                  4%                            8%                             £4m
+
+ £100m                                  4%                            10%                            £6m
+
+Hypothetical annual interest cost, no amortisation or fees.
+
+A company with £12m EBITDA and £4m initial interest coverage of 3.0x falls to 2.0x, 1.5x or 1.2x under the
+respective shocks if the refinanced debt is its sole interest-bearing liability. Test cash conversion and covenant
+headroom, not EBITDA alone.
+
+
+When the credit view changes
+The 195.2 bp IG and 511.5 bp HY figures are required opening spreads under the central assumptions, not
+observed market spreads. A broad market allocation cannot be declared cheap or expensive without a permitted,
+comparable opening OAS. If a bond clears the hurdle, test issuer cash flow, liquidity and rating migration before
+treating the excess as investable.
+
+
+
+
+Independent research | 29 November 2026                                                                                                        24
+2027 Global Outlook                                                                                                         Ahmet Kayra Sener
+
+
+
+Europe, sterling and private credit
+European public credit                                                    Private credit and loans
+The ECB independent path ends at 2.75%. Energy                            Floating coupons transfer higher policy rates into
+exposure and sovereign fragmentation can widen                            borrowers’ interest bills. Marking frequency can
+corporate funding premia even if the Bund curve rallies.                  obscure deterioration. Prioritise liquidity runway, PIK
+Compare issuer spread against a local government or                       share, amendments, non-accruals and realised
+swap curve and hedge currency and duration                                recoveries. A private spread cannot be ranked against a
+consistently. No comparable dated euro IG/HY OAS is                       public OAS without normalising seniority, collateral, call
+asserted here.                                                            terms, leverage, fees and illiquidity.
+
+Sterling public credit                                                    Structured credit
+The Bank of England notes that energy-intensive                           CLO tranche exposure depends on attachment,
+borrowers face funding pressure and that the                              collateral defaults, recoveries and overcollateralisation
+near-term maturity profile is relatively contained. With                  tests; agency MBS adds prepayment and negative
+a 3.75% independent Bank Rate endpoint, a rate rally is                   convexity. Avoid importing the generic corporate
+not sufficient for excess returns: an issuer-specific                     spread duration model into these instruments.
+spread shock can absorb the benefit. Watch utilities,
+transport and leveraged consumer exposures.
+
+Decision rule
+Reassess broad credit only when a licensed opening spread exceeds the weighted hurdle by a margin for omitted
+risks, or a documented change in the regime distribution lowers that hurdle. Sector screening is not an instruction
+to trade.
+
+Recovery, duration and the marginal borrower
+Default loss must be explicit. Reconstruct a one-year default probability from the existing cash-loss assumption
+using a purely illustrative 40% recovery rate. This is not an observed default forecast. It isolates the severity
+assumption and allows an independent audit of the hurdle.
+
+ Regime                                 IG loss bp                     IG PD                 HY loss bp                     HY PD
+
+ Base                                   12                             0.20%                 180                            3.00%
+
+ Disinflation                           6                              0.10%                 120                            2.00%
+
+ Inflation/fiscal                       30                             0.50%                 300                            5.00%
+
+ Recession                              60                             1.00%                 480                            8.00%
+
+Exhibit 3 | PD = expected loss / (1 − recovery); recovery 40% hypothetical. Loss is principal loss, not spread mark-to-market. Independent
+scenario inputs.
+
+ Recovery                               IG hurdle (6Y)                                     HY hurdle (3.5Y)
+
+ 20%                                    201.6 bp                                           585.5 bp
+
+ 40%                                    195.2 bp                                           511.5 bp
+
+ 60%                                    188.8 bp                                           437.5 bp
+
+Exhibit 4 | Weighted default probabilities held constant, weighted widening 28/77 bp. Hurdle excludes convexity, liquidity beyond cost and
+ratings migration.
+
+ Spread duration                                 IG required OAS                                   HY required OAS
+
+ 3Y / 2Y                                         111.2 bp                                          396.0 bp
+
+ 4Y / 3Y                                         139.2 bp                                          473.0 bp
+
+ 6Y / 3.5Y                                       195.2 bp                                          511.5 bp
+
+ 8Y / 5Y                                         251.2 bp                                          627.0 bp
+
+Exhibit 5 | Same loss and spread scenarios, varying duration only. This is a conditional underwriting threshold rather than an observed index
+valuation.
+
+
+Independent research | 29 November 2026                                                                                                         25
+2027 Global Outlook                                                                                                        Ahmet Kayra Sener
+
+
+Shorter credit duration reduces the hurdle, but changes the investable universe and refinancing mix. An issuer with
+weak liquidity cannot be treated as equivalent to a short investment-grade bond merely because duration is low.
+
+What the market disagrees with
+ Evidence / desk                           November view                                     Implication for this screen
+
+ JPM Asset Management                      Credit carry and resilient borrowers can          Challenge the research 20% inflation / 10%
+                                           support income                                    recession weights
+
+ Barclays Private Bank                     Prefers IG to HY; expects volatile spreads        Agrees with quality bias, not necessarily the
+                                                                                             research hurdle
+
+ BNP Paribas Wealth Management             Constructive European IG; neutral HY              US hurdle cannot rank euro credit
+
+ ECB Financial Stability Review            Recent spread widening follows                    Watch correlated sovereign and corporate
+                                           compression                                       repricing
+
+ IMF GFSR                                  Private credit leverage and liquidity risk        Add financing and cash-flow tests
+
+Exhibit 6 | Qualitative comparison, not a consensus survey. Public summaries: JPMAM and Barclays (16 Nov), BNP November, ECB November,
+IMF October 2026.
+
+AI financing warrants issuer-level diligence. Separate contracted cash flows from speculative capacity, assess
+customer concentration and power access, and stress refinancing alongside capex. Financial issuers additionally
+require capital, funding and subordination analysis; CRE borrowers require debt-service and loan-to-value tests. For
+structured credit, tranche cash-flow modelling replaces generic OAS duration.
+The research counterfactual is explicit: if probabilities shift from the inflation and recession states into the base
+state, the hurdle falls. A positive view is justified only after the market entry is compared on the same duration and
+recovery basis. The broad US defensive stance is conditional; no sector or regional ranking is established without
+data.
+
+The refinancing test: separate the spread from the capital structure
+The IMF’s October Global Financial Stability Report identifies a transmission channel that connects AI investment,
+sovereign yields and private credit liquidity. The critical question is not whether AI investment continues, but
+whether the marginal borrower can generate cash before its funding matures. For an illustrative issuer with debt of
+100, EBITDA of 15, existing debt cost 4%, and 40% of debt refinanced at 7%, interest expense rises from 4 to 5.2
+and interest coverage falls from 3.75× to 2.88×. A concurrent 20% EBITDA reduction cuts coverage to 2.31×. This
+is the reason to distinguish credit quality from market beta.
+
+ Illustrative issuer                     Initial                  Refinancing                   Refinancing + EBITDA shock
+
+ Debt                                    100                      100                           100
+
+ EBITDA                                  15                       15                            12
+
+ Interest expense                        4.0                      5.2                           5.2
+
+ EBITDA / interest                       3.75×                    2.88×                         2.31×
+
+Hypothetical cash-interest example, not issuer data; 40% of principal refinances from 4% to 7%. Excludes amortisation, hedges and fees.
+
+The implication for public and private credit differs. In public bonds, daily pricing reveals repricing quickly; in direct
+lending, covenant amendments and valuation lags can defer visible loss recognition. That does not mean private
+debt must underperform. It means the underwriting test must include cash-paid interest, interest capitalisation,
+lender protections and redemption constraints. A broad preference for credit based only on all-in yield is difficult to
+defend against a sovereign cash hurdle and a widening distribution of borrower outcomes.
+
+
+
+
+Independent research | 29 November 2026                                                                                                   26
+2027 Global Outlook                                                                                                             Ahmet Kayra Sener
+
+
+05 / Emerging markets debt & currencies
+
+
+Local carry is only as good as the
+currency-adjusted payoff
+Brazil is the more compelling research candidate under the original currency and yield scenarios; Mexico’s narrower
+external gap does not automatically translate into a higher expected return. Türkiye introduces an even larger
+nominal carry, but a larger sensitivity to inflation credibility and the exchange rate. The comparison must be made
+in USD after costs; nominal yields alone are not a ranking of opportunities.
+
+Brazil and Mexico: the market starting point
+ Metric                                                                        Brazil                            Mexico
+
+ Policy rate, November                                                         13.75%                            6.25%
+
+ 2027 average CPI (Independent)                                                4.30%                             3.80%
+
+ Simple real policy proxy                                                      9.45%                             2.45%
+
+ 10Y local benchmark, 27 Nov                                                   14.36%                            9.29%
+
+ FX, local per USD (ECB cross)                                                 5.4984                            19.5121
+
+ End-2027 FX (illustrative)                                                    5.75                              20.25
+
+ End-2027 policy (Independent)                                                 11.75%                            5.75%
+
+Policy: BCB and Banxico. Bond yields: Investing.com (Brazil) and countryeconomy.com (Mexico), indicative secondary benchmarks, not
+executable quotations. FX: ECB 27 Nov euro references divided by USD/EUR. Real policy proxy uses current nominal rate less 2027
+annual-average CPI; not a matched-horizon real yield.
+
+Brazil | the case for faster disinflation                                    Mexico | a different external balance
+The 4.3% annual-average CPI call assumes restrictive                         The narrower current-account gap gives Mexico a
+real rates suppress credit demand and services pricing,                      funding advantage, but a smaller real-policy buffer
+weaker growth reduces pricing power and energy                               makes carry more vulnerable to dollar strength. US
+pressure unwinds. Copom’s November reference                                 manufacturing demand, remittances and trade policy
+projection is 4.7% for end-2027 and Focus                                    are important channels. Banxico’s November cut was
+expectations 4.8%; these are year-end inflation                              effective 6 November; persistent core inflation could
+measures, not directly comparable with the                                   delay the projected easing.
+Independent annual average. The forecast is
+conditional, not evidence of a more dovish central bank.
+Fiscal deterioration, currency depreciation or renewed
+oil pressure would invalidate it.
+
+
+FX arithmetic and local duration
+A local return must be translated using an explicitly defined FX quote. With S = local units per USD, USD net return
+= (1 + local total return) × S₀/S₁ − 1 − cost. For an illustrative 0.50% cost, a 10% local return is fully absorbed at
+8.64% depreciation in USD per local unit. Equivalently, the local-per-USD quote can rise 9.45%.
+Exhibit / Local duration scenario screen
+ Scenario                 BRL yield Δ           BRL FX end          BRL USD net          MXN yield Δ          MXN FX end          MXN USD net
+
+ Base                     -50 bp                5.75                11.25%               -25 bp               20.25               6.25%
+
+ Disinflation             -150 bp               5.20                28.35%               -100 bp              18.25               22.76%
+
+ Inflation/fiscal         +200 bp               6.60                -13.56%              +150 bp              22.50               -13.53%
+
+ Recession                +50 bp                6.40                -4.40%               +50 bp               22.00               -6.23%
+
+First-order local return = entry yield less modified duration × yield change (Brazil 5Y, Mexico 6Y). No convexity or roll; 50 bp cost. FX and yield
+paths are assumptions for the approximate 12-month horizon.
+
+
+
+Independent research | 29 November 2026                                                                                                               27
+2027 Global Outlook                                                                                                  Ahmet Kayra Sener
+
+
+
+Currency can overwhelm carry
+The base case embeds modest currency weakness, while a fiscal or dollar shock can overwhelm local income. A
+currency hedge substitutes forward carry, basis and trading costs for realised spot moves. Without a dated forward
+quote we cannot establish hedged return, executable entry or benchmark-relative alpha.
+
+Separate country quality from investment return
+Brazil offers a large policy buffer, while Mexico has a              Mexico
+narrower external funding gap in the IMF projections.                Banxico lowered its target to 6.25% in November. The
+Neither observation alone defines a bond valuation.                  independent forecast assumes 1.6% growth and 3.8%
+                                                                     CPI in 2027. The US demand channel matters for
+Brazil
+                                                                     manufacturing, remittances and the currency. A
+The Selic target was 13.75% after the November                       relatively smaller current-account deficit mitigates
+decision. The independent forecast assumes 1.6% 2027                 some external funding concerns. Repricing in US rates
+growth and 4.3% average inflation, allowing measured                 or trade negotiations would still pass through quickly.
+easing. High real policy settings support disinflation but
+stretch interest costs and weaken private investment. A              Asia and other candidates
+fiscal credibility shock could raise long yields while the           China’s baseline has modest external demand and weak
+policy rate falls.                                                   property investment. India retains stronger growth but
+                                                                     energy import costs matter for inflation and FX.
+                                                                     Indonesia’s 2027 external gap looks narrower than
+                                                                     Brazil’s. Türkiye still has high inflation and an external
+                                                                     gap, while Poland has lower projected inflation and
+                                                                     distinct euro-area demand exposure. Saudi Arabia’s
+                                                                     projected narrowing depends on the oil and
+                                                                     export-volume rebound. South African bond valuation
+                                                                     hinges on funding and currency sensitivity.
+
+Exhibit 1 / External balances constrain the carry thesis
+ Economy                      2025 CA               2026 IMF CA                 2027 IMF CA                   2027 IMF CPI
+
+ Brazil                       -2.9                  -2.4                        -2.0                          4.1
+
+ Mexico                       -0.5                  -0.3                        -0.5                          3.6
+
+ Indonesia                    -0.1                  -1.6                        -1.0                          2.8
+
+ South Africa                 -0.5                  -0.7                        -0.9                          3.9
+
+ Türkiye                      -1.9                  -2.9                        -2.4                          26.5
+
+ Poland                       -1.0                  -1.9                        -1.5                          2.8
+
+ Saudi Arabia                 -2.6                  -3.5                        -1.3                          2.2
+
+Current account (CA) in % GDP. CPI in annual average %. Source IMF October 2026 WEO, Regional annex tables.
+
+
+Hard-currency debt and investment gates
+Hard-currency risk                                                   Regional watchlist
+USD sovereign bonds combine Treasury key-rate risk                   Indonesia’s lower projected external gap than Brazil is
+and sovereign spread risk. A duration rally may offset               supportive, but energy exposure and currency stability
+spread widening in a disinflationary recession; a                    matter. Poland is sensitive to euro-area demand and
+fiscal-inflation shock can make both legs lose.                      local inflation. South Africa requires careful fiscal and
+Recovery, legal jurisdiction, liquidity and maturity                 funding analysis. Türkiye’s high inflation makes nominal
+structure are essential. EMBI and GBI-EM are useful                  carry a particularly poor substitute for real or USD
+benchmark families, but no licensed observation or                   returns. Saudi Arabia’s external path is conditional on
+index return is reproduced here.                                     oil and exports.
+
+
+
+
+Independent research | 29 November 2026                                                                                            28
+2027 Global Outlook                                                                                                        Ahmet Kayra Sener
+
+
+Required underwriting package
+ Input                                                                 Status
+
+ Dated bond / ISIN, coupon, dirty price                                Not obtained; benchmark yields only
+
+ Spot FX reference                                                     ECB cross rates verified
+
+ FX forward / hedge basis                                              Not obtained
+
+ EMBI / GBI-EM benchmark and rights                                    Not obtained
+
+ Country macro and stress assumptions                                  Defined; scenario assumptions require approval
+
+No executable trade is claimed. Obtain all five inputs, compare duration-matched total returns in the same
+reporting currency and stress liquidity, taxes and transaction costs before reclassifying a watchlist candidate.
+
+A probability-weighted currency-adjusted screen
+ Metric                                                                Brazil                               Mexico
+
+ Weighted USD return                                                   8.14%                                4.35%
+
+ Excess vs USD 1Y 4.61%                                                +3.53 pp                             -0.26 pp
+
+ Inflation stress                                                      -13.56%                              -13.53%
+
+ +10 pp inflation probability                                          5.66%                                2.37%
+
+Exhibit 3 | Exact FX translation of a first-order bond return; 50/20/20/10 subjective scenario mix shared across reports. Not an
+instrument-level expected return. No FX forwards or benchmark index levels used.
+
+Brazil has the higher scenario-weighted return, but the stress result is negative and the model uses assumed
+duration rather than a named bond. Mexico does not clear the USD one-year proxy in the central mix. This
+supports a Brazil research priority, not a country allocation.
+
+ Base case                                                          Brazil                               Mexico
+
+ Local total return                                                 16.86%                               10.79%
+
+ Spot FX                                                            5.4984                               19.5121
+
+ FX ceiling vs USD 1Y                                               6.1131                               20.5665
+
+Exhibit 4 | S* = S0 × (1+local return)/(1+USD hurdle+cost); quote is local currency per USD. Cost 0.50%. A higher terminal quote produces a
+lower USD return.
+
+
+Country underwriting: score the evidence, not the story
+A country framework should distinguish macro capacity, market value and implementation. Use 25% fiscal/debt,
+20% external funding/reserves, 20% monetary credibility, 20% valuation and 15% liquidity/hedging as proposed
+research weights. Do not calculate a ranking with incomplete comparable inputs.
+
+ Dimension                        Brazil                                 Mexico                           Other covered markets
+
+ External balance                 2027 CA −2.0% GDP                      −0.5% GDP                        IMF table earlier
+
+ Monetary stance                  Real policy proxy 9.45%                2.45%                            Incomplete matched rates
+
+ Fiscal / reserves                Unscored                               Unscored                         Comparable series needed
+
+ Local valuation                  Benchmark only                         Benchmark only                   India 10Y 7.26%*
+
+ Hedge / liquidity                Missing forwards                       Missing forwards                 Unscored
+
+Exhibit 5 | Research readiness, not attractiveness scores. *India secondary 27 November 2026 benchmark:
+https://countryeconomy.com/bonds. Other country observations as earlier; no rights clearance implied.
+
+China’s property and credit transmission, India’s oil import exposure, Indonesia’s external balance, South African
+fiscal risks, Türkiye’s inflation credibility, Poland’s euro-area exposure and Saudi Arabia’s oil-linked external balance
+each require separate risk underwriting. No country receives a numeric rank from qualitative descriptions alone.
+
+
+
+Independent research | 29 November 2026                                                                                                       29
+2027 Global Outlook                                                                                                             Ahmet Kayra Sener
+
+
+J.P. Morgan AM’s Q4 EM research sees improving relative growth and opportunities in selected credit. The IMF’s
+October GFSR highlights resilience alongside funding and liquidity risks. The research Brazil screen could agree
+with selective carry, while Mexico’s relative return is less convincing under the research explicit FX assumptions.
+Both sources are context, not validation of the research independent numbers.
+
+Türkiye: local bonds offer asymmetric exposure to the credibility path
+The 27 November secondary ten-year TRY yield                               On those assumptions, the hypothetical unhedged base
+reference was 34.97%; the ECB-derived spot cross was                       return is 19.89% in USD, but the inflation shock loses
+50.7871 TRY per USD. This is not a named bond price.                       -30.35%. The weighted result is 12.04%; moving 10
+A deliberately conservative three-year assumed                             percentage points of probability from base to inflation
+modified duration recognises the high-coupon                               changes it to 7.02%. The local yield is therefore
+environment but is not measured for a specific security.                   potentially valuable only if the disinflation path remains
+The base case assumes 400 bp lower yields and                              credible. A meaningful positive expected result in an
+USD/TRY at 62, a judgemental depreciation                                  illustrative screen is not enough to establish a trade; the
+assumption rather than a forward quote. The weaker                         actual security duration, dirty price, forward basis and
+currency assumption reflects the reserve and                               tax treatment could alter the result materially.
+inflation-credibility risks discussed in Section III.
+ Scenario                 Weight          GDP %         Dec CPI %          Policy %          Δ yield bp          USD/TRY          USD net %
+
+ Base                     50%             3.2           24                 29                -400                62               19.89
+
+ Disinflation             20%             4.2           18                 23                -1000               57               46.49
+
+ Inflation/fiscal         20%             1.5           35                 39                +1000               76               -30.35
+
+ Recession/stress         10%             -0.5          27                 32                +400                70               -11.28
+
+Türkiye exhibit 5. Subjective scenarios; local return ≈ entry yield − assumed modified duration × yield change. USD net = (1 + local return) ×
+opening FX / terminal FX − 1 − 0.50% cost. Large yield changes make a linear duration approximation especially uncertain. No roll or convexity.
+Twelve-month approximation to end-2027.
+
+
+
+
+Türkiye exhibit 6. Cross-country comparison of hypothetical, differently calibrated local return screens; not actual performance or executable
+investment ranking.
+
+ Metric                                                Brazil                         Mexico                          Türkiye
+
+ Policy rate                                           13.75%                         6.25%                           36.00%
+
+ 2027 annual CPI estimate                              4.30%                          3.80%                           27.0%
+
+ Simple real policy proxy                              9.45 pp                        2.45 pp                         9.00 pp
+
+ 10Y indicative yield                                  14.36%                         9.29%                           34.97%
+
+ Weighted USD return                                   8.14%                          4.35%                           12.04%
+
+ Inflation stress                                      −13.56%                        −13.53%                         -30.35%
+
+ Weighted excess vs 1Y                                 +3.53 pp                       −0.26 pp                        +7.43 pp
+
+Türkiye exhibit 7. Starting policy less annual-average CPI is a simple proxy, not a horizon-matched real rate. Linear base FX ceiling: 71.01
+TRY/USD vs USD cash. Nonlinear sensitivity: page 33.
+
+
+
+Independent research | 29 November 2026                                                                                                        30
+2027 Global Outlook                                                                                                         Ahmet Kayra Sener
+
+
+The preferred next step is a comparison of a named TRY sovereign bond and a maturity-matched USD Eurobond
+rather than a broad Turkish allocation. A lower lira volatility regime can enhance local return but also conceal tail
+risk. The hard-currency route reduces direct translation exposure, yet sovereign spreads could widen when
+reserves deteriorate or global liquidity tightens. The following primary issue terms permit a security-level historical
+issue-date illustration, but not a current executable trade.
+
+The inflation probability at which carry stops paying
+The apparent Türkiye advantage in weighted return is smaller when examined through adverse-state exposure. The
+new calculation varies the inflation/fiscal-shock probability while preserving the relative mixture of the other three
+states. Brazil clears the 4.61% USD cash hurdle until the inflation probability reaches roughly 33%; Türkiye reaches
+roughly 34%. Mexico fails the hurdle at the central 20% shock probability. Türkiye’s extra expected return is
+therefore accompanied by a much larger drawdown in the adverse scenario, not a dramatically stronger resilience
+threshold.
+
+ Country                Weighted USD %                   Inflation stress %                  Shock probability at cash break-even
+
+ Brazil                 8.14                             -13.56                              33.0%
+
+ Mexico                 4.35                             -13.53                              18.8%
+
+ Türkiye                12.04                            -30.35                              34.0%
+
+New sensitivity; other scenario probabilities retain 50:20:10 relative proportions. USD 1Y proxy 4.61%; source: explicitly assumed local
+duration, yields and FX scenarios in preceding tables. Thresholds are model-implied, not statistical estimates.
+
+The most important Türkiye counterargument is that reduced retail loan growth can lower demand enough to
+restore price stability without further currency weakness. The CBRT’s November stability report shows strong bank
+external funding access but also emerging retail-credit deterioration. That combination argues for monitoring
+banks’ funding resilience and household stress separately. Its October policy summary reported a 251 bp five-year
+CDS premium on 21 October, a dated risk reference rather than a tradable cash-bond spread. The case for
+Eurobonds would become more compelling if actual spread compensation exceeded plausible losses and funding
+shocks. The current comparative view is selective research, not a positive allocation decision.
+Sources: CBRT Financial Stability Report, November 2026; CBRT October MPC summary 2026-47 (CDS reference dated 21 October).
+
+
+Türkiye in hard currency: the price of avoiding direct lira exposure
+The sovereign’s November EUR issue supplies a useful security-level test. The 5.85% November 2034 bond priced
+at 98.301 per 100 on 18 November, yielding 6.125%, or 283.4 bp above its benchmark Bund. The September USD
+issue offers a separate, earlier reference. Issue prices are not 27 November secondary prices; comparing spreads
+across currencies and dates does not establish relative value. The distinction is consequential: a euro bond removes
+direct TRY exposure but introduces EUR/USD translation risk for a dollar investor. A dollar bond avoids that
+translation but remains exposed to sovereign and Treasury repricing.
+
+ Issue terms                                         EUR 2034                                    USD 2037
+
+ ISIN                                                XS3578925037                                US900123DW77
+
+ Pricing date                                        18 Nov 2026                                 23 Sep 2026
+
+ Coupon / issue yield                                5.85% / 6.125%                              7.50% / 7.65%
+
+ Issue price                                         98.301                                      98.957
+
+ Benchmark spread                                    283.4 bp Bund                               252.8 bp Treasury
+
+SEC filed final issue terms. Historical primary pricing, not a current secondary quote; benchmark spreads differ in currency and timestamp.
+ Scenario                      EUR exit yield            Net EUR HPR                   Min. EUR/USD change vs USD cash
+ Base                          6.125%                    5.92%                         -1.24%
+ Disinflation                  5.125%                    11.73%                        -6.36%
+ Inflation/fiscal              8.125%                    -4.52%                        +9.54%
+ Recession                     7.125%                    0.52%                         +4.06%
+One-year issue-date holding, annual coupon + 7Y residual price, 20 bp cost. EUR/USD is USD per EUR; negative threshold permits depreciation
+versus 4.61% USD cash. Assumed exit yields; no live FX or hedge.
+
+
+
+
+Independent research | 29 November 2026                                                                                                       31
+2027 Global Outlook                                                                                                         Ahmet Kayra Sener
+
+
+
+Hard currency does not remove sovereign risk
+An unchanged yield provides a carry-led EUR return, whereas a 200 bp widening in total yield can overwhelm
+coupon income. The hard-currency route is therefore not automatically a safer investment than local debt: the
+instrument has longer duration, and the currency denomination does not eliminate sovereign risk. The evidence
+supports monitoring both routes, rather than converting the higher modelled local carry into a recommendation.
+Reprice both bonds at a common observation date before allocating.
+
+
+06 / Fixed income investment playbook
+
+
+Put the loss budget before the yield target
+The research preference is a modest intermediate Treasury allocation alongside capital-preserving short exposure.
+The earlier portfolio examples exceeded the stated 1 pp five-year sleeve stress limit. Rather than raise the limit
+after selecting weights, the revised examples retain the limit and shift six percentage points from five-year to
+one-year exposure in the core and duration-hedge portfolios. Aggregate limits are illustrative mandate design
+choices, not calibrated risk tolerances or actual investor mandates.
+
+ Mandate                                 1Y                  2Y                   5Y                    10Y                  30Y
+
+ Liquidity-first                         70%                 25%                  5%                    0%                   0%
+
+ Core sovereign                          31%                 30%                  29%                   10%                  0%
+
+ Duration hedge                          16%                 20%                  29%                   25%                  10%
+
+Exhibit 1. Revised opening weights; 1 pp standalone five-year stress-underperformance limit applies to all mandates. USD nominal synthetic
+instruments, no leverage.
+
+ Mandate                     Base %            Disinflation %            Inflation %             Recession %               Weighted %
+
+ Liquidity-first             4.78              5.08                      4.29                    5.41                      4.80
+
+ Core sovereign              5.20              6.45                      2.73                    7.97                      5.24
+
+ Duration hedge              5.52              8.17                      0.21                    11.19                     5.56
+
+Exhibit 2. New independent robustness model: exact semiannual cash-flow repricing at interpolated residual-maturity yields; 5 bp costs, 4.35%
+coupon reinvestment assumption; subjective weights 50/20/20/10. Supersedes the prior partially reconstructed portfolio table. Not achieved
+performance.
+
+ Mandate                     DV01/$1m             +100 bp price shock             5Y stress pp                Total stress shortfall pp
+
+ Liquidity-first             $137                 -1.37%                          0.172                       0.32
+
+ Core sovereign              $293                 -2.93%                          0.995                       1.88
+
+ Duration hedge              $525                 -5.25%                          0.995                       4.40
+
+Exhibit 3. DV01 from symmetric ±1 bp repricing, linear parallel shock separate from holding-period stress. Standalone 5Y loss budget retained
+at 1 pp.
+
+All mandates now use the same complete scenario return engine. The five-year sleeve contributes less than one
+percentage point of portfolio stress underperformance; the overall duration hedge still experiences a much larger
+downside than the core sovereign portfolio. This is a choice about the cost of recession insurance, not a
+mechanically optimised allocation. The liquidity-first mandate is the more defensible match for near-term liabilities.
+
+The five-year Treasury: conviction should survive a second model
+A full repricing exercise uses the official 27 November Treasury par curve, a linear interpolation of the documented
+scenario exit targets and explicit additional nodes. It reproduces the earlier five-year base and inflation-state results
+to rounding. It does not reproduce every original scenario yield, which was unavailable. The alternative
+specification is a more constructive long-end scenario set: the 30-year expected return increases to 6.25%, above
+five-year 5.71%. That result is useful precisely because it challenges the earlier ranking rather than preserving it by
+construction.
+
+
+
+Independent research | 29 November 2026                                                                                                      32
+2027 Global Outlook                                                                                                           Ahmet Kayra Sener
+
+
+ Tenor              Base %       Disinfl. %            Inflation %            Recession %           Weighted %            Exit hurdle %
+
+ 1Y                 4.61         4.61                  4.61                   4.61                  4.61                  —
+
+ 2Y                 5.07         5.85                  4.01                   6.59                  5.17                  4.77
+
+ 5Y                 5.70         7.76                  1.18                   10.67                 5.71                  4.78
+
+ 10Y                6.01         10.14                 -2.41                  14.68                 6.02                  4.99
+
+ 30Y                6.11         14.80                 -10.67                 23.71                 6.25                  5.38
+
+Exhibit 4. New robustness model, synthetic par bonds. 12-month holding period; cost 5 bp; reinvestment 4.35%; exit yield is residual-maturity
+yield. All exit assumptions are judgemental.
+
+The key conclusion survives on risk grounds, not on the claim that the five-year always maximises expected return.
+With other state probabilities reweighted proportionally, a rise in the inflation-shock probability from 20% to
+roughly 23.5% eliminates the 30-year expected-return advantage over five-year. The ten-year advantage
+disappears at 26.4%. The long end has a narrow margin for forecasting error, even when its central expected return
+is higher. For an income-oriented portfolio the stronger case remains intermediate duration; a separate, capped
+long-duration sleeve may be justified for explicit recession protection.
+
+
+
+
+Exhibit 4a. Independent robustness case; expected vs adverse state. Scenario estimates, not realised performance.
+
+
+Türkiye: nonlinear cash-flow sensitivity
+ Scenario                                 Exit yield                 Local HPR               Exact USD                  Linear USD
+ Base                                     30.97%                     46.75%                  19.71%                     19.89%
+ Disinflation                             24.97%                     69.63%                  50.64%                     46.49%
+ Inflation/fiscal                         44.97%                     13.52%                  -24.64%                    -30.35%
+ Recession                                38.97%                     25.24%                  -9.64%                     -11.28%
+Synthetic 10Y annual-coupon par bond, 34.97% indicative benchmark used as coupon assumption; 9Y residual repriced after one coupon; same
+FX and 50 bp cost as p. 30. Weighted USD return 14.09% vs 12.04% linear. Not a named security or current quote.
+
+A cash-led international risk allocation
+65% USD 1Y, 10% USD 5Y, 10% UK, 5% Germany, 5% Japan (foreign 10Y hedge proxies), 3% Brazil local and 2% Türkiye
+synthetic local. No credit sleeve until permitted spread data clear the underwriting test.
+ Base                         Disinflation                 Inflation                    Recession                    Weighted
+ 5.29%                        7.80%                        1.76%                        6.73%                        5.23%
+Hypothetical USD capital weights; 50/20/20/10 probabilities. Stress shortfall vs USD cash 2.85 pp vs illustrative 3 pp cap. Foreign hedge proxies
+assume conversion of realised proceeds, not fixed executable hedges; EM FX unhedged. No correlation optimisation. Scenario magnitudes differ
+by sleeve.
+
+
+
+
+Independent research | 29 November 2026                                                                                                       33
+2027 Global Outlook                                                                                                      Ahmet Kayra Sener
+
+
+
+Investment views and decision conditions
+ Exposure                                   Research stance                                Reason / what would change it
+
+ US 1Y                                      Favourable for capital preservation            Horizon match; reinvestment risk after
+                                                                                           maturity
+
+ US 5Y                                      Favourable, conditional                        Carry and modelled upside; exit hurdle near
+                                                                                           4.78%
+
+ US 30Y                                     Cautious                                       Supply and inflation tail; improve on higher
+                                                                                           compensation or demand collapse
+
+ UK gilts / SONIA                           Watchlist                                      Dated policy gap; refresh matched forward
+                                                                                           and costs
+
+ Bunds / JGBs                               Neutral / watchlist                            Local policy divergence; currency hedge and
+                                                                                           term premium not priced
+
+ US IG / HY                                 Cautious on broad beta                         Weighted spread hurdle; reopen on wider
+                                                                                           spreads or lower tail risk
+
+ Europe / sterling credit                   Insufficient comparable valuation              Need dated local spreads and duration
+
+ Brazil local bonds                         Research priority                              Positive model edge; verify bond and
+                                                                                           currency hedge
+
+ Mexico local bonds                         Cautious                                       Weighted return below USD 1Y under
+                                                                                           assumptions
+
+ Türkiye debt                               Watchlist                                      Potential carry; reserve, inflation and FX tail
+                                                                                           risks; compare actual local and USD bonds
+
+ Private and structured credit              Selective research only                        Borrower cash flow, covenant and tranche
+                                                                                           modelling needed
+
+Exhibit 5. Research opinions under the stated scenario framework; not personalised recommendations or actual portfolio positions.
+
+
+Monitoring and invalidation
+Revisit the sovereign allocation after a material move in real yields, inflation expectations, issuance composition or
+labour-market data. For the sterling candidate, require a matched forward, instrument conventions and
+collateral-adjusted economics. For credit, compare current spread with the probability-weighted hurdle and
+separately assess refinancing coverage. For local EM debt, check the currency break-even, net reserves and
+liquidity. An opportunity does not become investable until the relevant pricing and implementation inputs are
+available.
+
+
+METHODOLOGY & SOURCES
+
+
+Evidence, definitions and important information
+The research cutoff is 29 November 2026. Forecasts                      Prepared with AI assistance in data handling, modelling,
+are conditional judgemental estimates unless a specific                 drafting and cover artwork. For general information,
+model is described. Scenario probabilities are                          not personalised investment advice or an invitation to
+subjective. Treasury instruments are synthetic par                      transact. Forecasts and hypothetical returns are not
+proxies; credit hurdles use linear spread returns; EM                   realised performance; capital may be lost. On 30
+models use approximate local returns and exact FX                       November 2026 the author approved the research and
+translation. The GDP models use revised historical                      declared no direct or indirect positions or relevant
+data, and the annual bond reconstruction is not an                      financial or commercial interests. No FCA approval or
+executable strategy or comprehensive point‐in‐time                      legal clearance is claimed. Data reuse is subject to
+backtest. No live global portfolio optimisation is                      provider terms; ICE index observations are not
+claimed.                                                                reproduced. Contact: aksener@aol.com.
+
+
+
+
+Independent research | 29 November 2026                                                                                                      34
+2027 Global Outlook                                                                                                     Ahmet Kayra Sener
+
+
+
+Fourteen annual observations: duration is expensive insurance
+The historical reconstruction is extended to 2012–2025 using the official US Treasury year-end par curves. It
+independently reprices synthetic par bonds purchased at the prior December curve and sold after one year at the
+subsequent residual-maturity yield, using linear interpolation, coupon reinvestment and a 5 bp cost. There are 14
+observations for each tenor, including the pandemic and the 2022 rate shock. This is a calendar-year diagnostic, not
+a historical investment strategy or a daily mark-to-market drawdown measure.
+
+ Tenor           Mean return             Sample volatility            Worst year             Negative years       Frozen-curve MAE
+
+ 1Y              1.56%                   1.80%                        0.05%                  0                    0.00 pp
+
+ 2Y              1.50%                   2.20%                        -3.18%                 2                    0.78 pp
+
+ 5Y              1.76%                   4.24%                        -9.19%                 3                    2.53 pp
+
+ 10Y             1.86%                   7.46%                        -16.49%                4                    4.96 pp
+
+ 30Y             1.60%                   15.20%                       -33.83%                6                    10.43 pp
+
+2012–2025 annual synthetic holding-period returns; 14 intervals. Arithmetic mean and sample standard deviation; worst calendar-year return,
+not peak-to-trough drawdown. Frozen curve = residual yield from opening curve. US Treasury December daily par curves, 2011–2025; own
+calculations.
+
+
+
+
+Synthetic calendar-year reconstruction; abbreviated years on horizontal axis. Past results are not a forecast.
+
+The thirty-year proxy delivered only modestly different average returns from the five-year proxy in this particular
+sample, with more than three times the sample volatility and a substantially worse worst-year outcome. The extra
+expected return from long duration under the alternative 2027 scenarios therefore deserves a meaningful loss
+budget. The result is not proof that five years is always superior: the sample includes a historic low-rate era and a
+sharp inflation reset, and it ignores daily drawdowns, investor-specific taxes and actual execution. It supports a
+conditional insurance allocation rather than relying on the long end as a permanent core holding.
+
+Calculation conventions and reproducibility
+The supplementary calculation model is based on dated Treasury par curves. A semiannual bootstrap uses d(n) = [1
+− c × sum of earlier discount factors] / (1 + c), where c is the semiannual par coupon. All 60 semiannual nodes
+reprice at par. The holding-period engine uses a separate yield-to-maturity approximation for the residual bond,
+plus two coupons and first-coupon reinvestment, less 5 bp cost. This is not full zero-curve repricing of an
+executable bond. DV01 is the symmetric price difference for ±1 bp yield shocks. The historical diagnostic uses
+verified year-end curves from 2021 to 2025 and an unchanged-curve benchmark; the four-year sample is retained
+for continuity with the inherited exhibit, and the expanded 14-year diagnostic above is the preferred historical
+comparison. Neither establishes forecasting skill.
+ Tenor               Reconstructed curve MAE (pp)                                    Income benchmark MAE (pp)
+ 1Y                  0.00                                                            0.00
+ 2Y                  1.38                                                            1.26
+ 5Y                  3.90                                                            3.78
+ 10Y                 6.65                                                            6.61
+ 30Y                 12.22                                                           12.42
+2022–2025 subset; same coupon, reinvestment and 5 bp cost assumptions. Source: US Treasury historical curves.
+
+
+Independent research | 29 November 2026                                                                                                  35
+2027 Global Outlook                                                                                                      Ahmet Kayra Sener
+
+
+
+Model interpretation
+The original duration scenarios and the independent repricing specification on page 33 are separate sensitivities. The
+extended fourteen-year diagnostic is preferred to the four-year subset; neither demonstrates out-of-sample forecasting
+skill.
+
+The credit model subtracts default loss, duration times spread widening and costs from starting spread.
+Emerging-market calculations use exact FX translation of an approximate local return; a large yield move is not
+adequately captured by a first-order duration approximation. The EM currency probability threshold varies the
+inflation-state probability and rescales the other three. Neither model establishes an executable quote, and missing
+index or forward data are not treated as zero.
+
+
+Selected sources
+Sources for text, exhibits and calculations. Links lead to selected releases or source portals.
+
+MACROECONOMICS & FORECASTS                                                   SOVEREIGN, CREDIT & FX MARKET DATA
+IMF — World Economic Outlook (Oct 2026); US Article IV                       US Treasury — daily nominal and real par curves, 2011–2026;
+(Apr 2026); Global Financial Stability Report (Oct 2026).                    Nov 2026 refunding and 10 Nov auction (91282CRX1).
+IMF IFS via FRED — annual real GDP, NGDPRXDC[ISO]A.                          Federal Reserve Board via FRED — Kim–Wright ten‐year
+BEA — Q3 2026 GDP; 2024 annual GDP estimate (Feb                             fitted yield and term premium.
+2025); Oct 2026 Personal Income and Outlays.                                 UK DMO — revised financing remit, 28 Oct 2026.
+ONS — Q3 2026 GDP first estimate; Oct 2026 CPI.                              bondScovery — fitted sovereign benchmark curves, 27 Nov.
+Eurostat — Q3 GDP, Oct HICP, labour and rates data.                          Countryeconomy; Investing.com; FinFab; Finance with Kunal
+Philadelphia Fed — Q4 2026 Survey of Professional                            — indicative sovereign yield references, Nov 2026.
+Forecasters.                                                                 ECB — FX reference rates, 27 Nov 2026.
+OBR — Economic and fiscal outlook, Oct 2026.                                 ECR Research — indicative FX/forward snapshot, 27 Nov.
+OECD — Interim Economic Outlook, 23 Sep 2026.                                German Finance Agency — DE000BU2Z072; GiltIQ —
+ING THINK — forecasts, 10 Nov 2026.                                          GB00BQC82C90, 27 Nov reference marks.
+BNP Paribas — scenario and forecasts, 2 Nov 2026.                            ICE BofA OAS series via FRED — BAMLC0A0CM (IG),
+                                                                             BAMLH0A0HYM2 (HY); reference only.
+Goldman Sachs — 2027 global growth outlook; Deutsche
+Bank Private Bank — Capital Market Outlook 2027.                             TÜRKİYE
+                                                                             CBRT — 22 Oct decision; Oct MPC summary; Inflation
+CENTRAL BANKS & FINANCIAL STABILITY
+                                                                             Report IV and governor briefing, 12 Nov; Nov market and
+Federal Reserve — Sep 2026 SEP; Oct 2026 FOMC
+                                                                             sectoral expectations; Nov Financial Stability Report.
+statement and minutes; Nov 2026 Financial Stability Report.
+                                                                             TURKSTAT — Q2 2026 GDP; Oct 2026 CPI.
+Bank of England — Nov 2026 Monetary Policy Report,
+Market Participants Survey and Financial Stability Report;                   Türkiye Treasury — 2027 financing programme, 30 Oct 2026.
+2027 MPC calendar.                                                           SEC — EUR 5.85% 2034 final terms (18 Nov) and prospectus;
+ECB — Oct 2026 monetary policy decision; Nov 2026                            USD 7.50% 2037 final terms (23 Sep).
+Financial Stability Review.
+                                                                             EXTERNAL INVESTMENT VIEWS
+Bank of Japan — Oct 2026 policy / governor briefing.
+                                                                             J.P. Morgan Asset Management — 2027 fixed income
+Bank of Canada — Oct 2026 decision and MPR; benchmark                        outlook, 16 Nov; Q4 2026 emerging‐market debt outlook.
+yields.
+                                                                             Barclays Private Bank — The debt fairy tale brings repricing
+RBA — Nov 2026 policy decision.                                              opportunities, 16 Nov 2026.
+BCB — Nov 2026 Copom statement and minutes; Banxico —                        BNP Paribas Wealth Management — Fixed Income Focus,
+5 Nov 2026 policy statement.                                                 Nov 2026.
+RBI (7 Oct); Bank Indonesia (18 Nov); SARB (19 Nov) — 2026
+policy decisions; China State Council, 2 Nov repo reference.                 PUBLICATION CONSIDERATIONS
+                                                                             FCA — UK MAR and investment recommendations; financial
+                                                                             promotions guidance.
+
+
+Market-data use: secondary-provider benchmark observations and derived hedge illustrations are indicative. Redistribution permissions
+have not been independently established; verify the applicable terms or substitute permitted sources before public distribution.
+
+
+
+
+Independent research | 29 November 2026                                                                                                     36
+
