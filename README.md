@@ -19,6 +19,10 @@ The report leads with five calls for 2027: five-year over thirty-year Treasuries
 
 **Research cutoff:** 16 December 2026. Market data at the 15 December 2026 close unless stated.
 
+## Authorship
+
+Research questions, investment calls and final judgement by Ahmet Kayra Sener. AI tools assisted with data handling, modelling and drafting.
+
 ## Important information
 
 This repository presents independent research for informational purposes only. Forecasts and model outputs are conditional estimates, not guarantees or investment advice. Third-party data remain subject to their respective providers' terms.
